@@ -1,0 +1,606 @@
+name,group,order,family,species,quiz_answer_groups,,virginia
+black-bellied whistling-duck,ducks,anseriformes,anatidae,dendrocygna autumnalis,sea_ducks,,1
+fulvous whistling-duck,ducks,anseriformes,anatidae,dendrocygna bicolor,sea_ducks,,1
+emperor goose,geese,anseriformes,anatidae,anser canagicus,geese,,0
+snow goose,geese,anseriformes,anatidae,anser caerulescens,geese,,0
+ross's goose,geese,anseriformes,anatidae,anser rossii,geese,,0
+greater white-fronted goose,geese,anseriformes,anatidae,anser albifrons,geese,,0
+brant,geese,anseriformes,anatidae,branta bernicla,geese,,0
+cackling goose,geese,anseriformes,anatidae,branta hutchinsii,geese,,0
+canada goose,geese,anseriformes,anatidae,branta canadensis,geese,,0
+mute swan,swans,anseriformes,anatidae,cygnus olor,geese,,0
+trumpeter swan,swans,anseriformes,anatidae,cygnus buccinator,geese,,0
+tundra swan,swans,anseriformes,anatidae,cygnus columbianus,geese,,0
+muscovy duck,ducks,anseriformes,anatidae,cairina moschata,dabblers,,0
+wood duck,ducks,anseriformes,anatidae,aix sponsa,dabblers,,0
+blue-winged teal,ducks,anseriformes,anatidae,spatula discors,dabblers,,0
+cinnamon teal,ducks,anseriformes,anatidae,spatula cyanoptera,dabblers,,0
+northern shoveler,ducks,anseriformes,anatidae,spatula clypeata,dabblers,,0
+gadwall,ducks,anseriformes,anatidae,mareca strepera,dabblers,,0
+eurasian wigeon,ducks,anseriformes,anatidae,mareca penelope,dabblers,,0
+american wigeon,ducks,anseriformes,anatidae,mareca americana,dabblers,,0
+mallard,ducks,anseriformes,anatidae,anas platyrhynchos,dabblers,,0
+american black duck,ducks,anseriformes,anatidae,anas rubripes,dabblers,,0
+mottled duck,ducks,anseriformes,anatidae,anas fulvigula,dabblers,,0
+northern pintail,ducks,anseriformes,anatidae,anas acuta,dabblers,,0
+green-winged teal,ducks,anseriformes,anatidae,anas crecca,dabblers,,0
+canvasback,ducks,anseriformes,anatidae,aythya valisineria,dabblers,,0
+redhead,ducks,anseriformes,anatidae,aythya americana,dabblers,,0
+ring-necked duck,ducks,anseriformes,anatidae,aythya collaris,dabblers,,0
+greater scaup,ducks,anseriformes,anatidae,aythya marila,dabblers,,0
+lesser scaup,ducks,anseriformes,anatidae,aythya affinis,dabblers,,0
+steller's eider,ducks,anseriformes,anatidae,polysticta stelleri,sea_ducks,,0
+king eider,ducks,anseriformes,anatidae,somateria spectabilis,sea_ducks,,0
+common eider,ducks,anseriformes,anatidae,somateria mollissima,sea_ducks,,0
+harlequin duck,ducks,anseriformes,anatidae,histrionicus histrionicus,sea_ducks,,0
+surf scoter,ducks,anseriformes,anatidae,melanitta perspicillata,sea_ducks,,0
+white-winged scoter,ducks,anseriformes,anatidae,melanitta fusca,sea_ducks,,0
+black scoter,ducks,anseriformes,anatidae,melanitta americana,sea_ducks,,0
+long-tailed duck,ducks,anseriformes,anatidae,clangula hyemalis,sea_ducks,,0
+bufflehead,ducks,anseriformes,anatidae,bucephala albeola,sea_ducks,,0
+common goldeneye,ducks,anseriformes,anatidae,bucephala clangula,sea_ducks,,0
+barrow's goldeneye,ducks,anseriformes,anatidae,bucephala islandica,sea_ducks,,0
+hooded merganser,ducks,anseriformes,anatidae,lophodytes cucullatus,sea_ducks,,0
+common merganser,ducks,anseriformes,anatidae,mergus merganser,sea_ducks,,0
+red-breasted merganser,ducks,anseriformes,anatidae,mergus serrator,sea_ducks,,0
+ruddy duck,ducks,anseriformes,anatidae,oxyura jamaicensis,dabblers,,0
+plain chachalaca,game birds,galliformes,cracidae,ortalis vetula,grouse,,0
+mountain quail,game birds,galliformes,odontophoridae,oreortyx pictus,grouse,,0
+northern bobwhite,game birds,galliformes,odontophoridae,colinus virginianus,grouse,,0
+scaled quail,game birds,galliformes,odontophoridae,callipepla squamata,grouse,,0
+california quail,game birds,galliformes,odontophoridae,callipepla californica,grouse,,0
+gambel's quail,game birds,galliformes,odontophoridae,callipepla gambelii,grouse,,0
+montezuma quail,game birds,galliformes,odontophoridae,cyrtonyx montezumae,grouse,,0
+chukar,game birds,galliformes,phasianidae,alectoris chukar,grouse,,0
+ring-necked pheasant,game birds,galliformes,phasianidae,phasianus colchicus,grouse,,0
+gray partridge,game birds,galliformes,phasianidae,perdix perdix,grouse,,0
+ruffed grouse,game birds,galliformes,phasianidae,bonasa umbellus,grouse,,0
+greater sage-grouse,game birds,galliformes,phasianidae,centrocercus urophasianus,grouse,,0
+gunnison sage-grouse,game birds,galliformes,phasianidae,centrocercus minimus,grouse,,0
+spruce grouse,game birds,galliformes,phasianidae,falcipennis canadensis,grouse,,0
+willow ptarmigan,game birds,galliformes,phasianidae,lagopus lagopus,grouse,,0
+rock ptarmigan,game birds,galliformes,phasianidae,lagopus muta,grouse,,0
+white-tailed ptarmigan,game birds,galliformes,phasianidae,lagopus leucura,grouse,,0
+dusky grouse,game birds,galliformes,phasianidae,dendragapus obscurus,grouse,,0
+sooty grouse,game birds,galliformes,phasianidae,dendragapus fuliginosus,grouse,,0
+sharp-tailed grouse,game birds,galliformes,phasianidae,tympanuchus phasianellus,grouse,,0
+greater prairie-chicken,game birds,galliformes,phasianidae,tympanuchus cupido,grouse,,0
+lesser prairie-chicken,game birds,galliformes,phasianidae,tympanuchus pallidicinctus,grouse,,0
+wild turkey,game birds,galliformes,phasianidae,meleagris gallopavo,grouse,,0
+red-throated loon,loons,gaviiformes,gaviidae,gavia stellata,grebes,,0
+pacific loon,loons,gaviiformes,gaviidae,gavia pacifica,grebes,,0
+common loon,loons,gaviiformes,gaviidae,gavia immer,grebes,,0
+least grebe,grebes,podicipediformes,podicipedidae,tachybaptus dominicus,grebes,,0
+pied-billed grebe,grebes,podicipediformes,podicipedidae,podilymbus podiceps,grebes,,0
+horned grebe,grebes,podicipediformes,podicipedidae,podiceps auritus,grebes,,0
+red-necked grebe,grebes,podicipediformes,podicipedidae,podiceps grisegena,grebes,,0
+eared grebe,grebes,podicipediformes,podicipedidae,podiceps nigricollis,grebes,,0
+western grebe,grebes,podicipediformes,podicipedidae,aechmophorus occidentalis,grebes,,0
+clark's grebe,grebes,podicipediformes,podicipedidae,aechmophorus clarkii,grebes,,0
+laysan albatross,seabirds,procellariiformes,diomedeidae,phoebastria immutabilis,seabirds,,0
+black-footed albatross,seabirds,procellariiformes,diomedeidae,phoebastria nigripes,seabirds,,0
+northern fulmar,seabirds,procellariiformes,procellariidae,fulmarus glacialis,seabirds,,0
+fork-tailed storm-petrel,seabirds,procellariiformes,hydrobatidae,oceanodroma furcata,seabirds,,0
+wood stork,storks,ciconiiformes,ciconiidae,mycteria americana,cranes,,0
+magnificent frigatebird,seabirds,suliformes,fregatidae,fregata magnificens,seabirds,,0
+masked booby,seabirds,suliformes,sulidae,sula dactylatra,seabirds,,0
+blue-footed booby,seabirds,suliformes,sulidae,sula nebouxii,seabirds,,0
+brown booby,seabirds,suliformes,sulidae,sula leucogaster,seabirds,,0
+red-footed booby,seabirds,suliformes,sulidae,sula sula,seabirds,,0
+northern gannet,seabirds,suliformes,sulidae,morus bassanus,seabirds,,0
+brandt's cormorant,cormorants,suliformes,phalacrocoracidae,phalacrocorax penicillatus,seabirds,,0
+pelagic cormorant,cormorants,suliformes,phalacrocoracidae,phalacrocorax pelagicus,seabirds,,0
+great cormorant,cormorants,suliformes,phalacrocoracidae,phalacrocorax carbo,seabirds,,0
+neotropic cormorant,cormorants,suliformes,phalacrocoracidae,phalacrocorax brasilianus,seabirds,,0
+double-crested cormorant,cormorants,suliformes,phalacrocoracidae,phalacrocorax auritus,seabirds,,0
+anhinga,anhingas,suliformes,anhingidae,anhinga anhinga,seabirds,,0
+american white pelican,pelicans,pelecaniformes,pelecanidae,pelecanus erythrorhynchos,seabirds,,0
+brown pelican,pelicans,pelecaniformes,pelecanidae,pelecanus occidentalis,seabirds,,0
+american bittern,herons,pelecaniformes,ardeidae,botaurus lentiginosus,cranes,,0
+least bittern,herons,pelecaniformes,ardeidae,ixobrychus exilis,cranes,,0
+great blue heron,herons,pelecaniformes,ardeidae,ardea herodias,herons,,0
+great egret,herons,pelecaniformes,ardeidae,ardea alba,herons,,0
+snowy egret,herons,pelecaniformes,ardeidae,egretta thula,herons,,0
+little blue heron,herons,pelecaniformes,ardeidae,egretta caerulea,herons,,0
+tricolored heron,herons,pelecaniformes,ardeidae,egretta tricolor,herons,,0
+reddish egret,herons,pelecaniformes,ardeidae,egretta rufescens,herons,,0
+cattle egret,herons,pelecaniformes,ardeidae,bubulcus ibis,herons,,0
+green heron,herons,pelecaniformes,ardeidae,butorides virescens,herons,,0
+black-crowned night-heron,herons,pelecaniformes,ardeidae,nycticorax nycticorax,herons,,0
+yellow-crowned night-heron,herons,pelecaniformes,ardeidae,nyctanassa violacea,herons,,0
+white ibis,ibis,pelecaniformes,threskiornithidae,eudocimus albus,cranes,,0
+glossy ibis,ibis,pelecaniformes,threskiornithidae,plegadis falcinellus,cranes,,0
+white-faced ibis,ibis,pelecaniformes,threskiornithidae,plegadis chihi,cranes,,0
+roseate spoonbill,spoonbills,pelecaniformes,threskiornithidae,platalea ajaja,cranes,,0
+black vulture,vultures,cathartiformes,cathartidae,coragyps atratus,raptors,,0
+turkey vulture,vultures,cathartiformes,cathartidae,cathartes aura,raptors,,0
+california condor,vultures,cathartiformes,cathartidae,gymnogyps californianus,raptors,,0
+osprey,osprey,accipitriformes,pandionidae,pandion haliaetus,raptors,,0
+white-tailed kite,kites,accipitriformes,accipitridae,elanus leucurus,raptors,,0
+swallow-tailed kite,kites,accipitriformes,accipitridae,elanoides forficatus,raptors,,0
+golden eagle,eagles,accipitriformes,accipitridae,aquila chrysaetos,raptors,,0
+snail kite,kites,accipitriformes,accipitridae,rostrhamus sociabilis,raptors,,0
+mississippi kite,kites,accipitriformes,accipitridae,ictinia mississippiensis,raptors,,0
+northern harrier,harriers,accipitriformes,accipitridae,circus hudsonius,raptors,,0
+sharp-shinned hawk,accipiters,accipitriformes,accipitridae,accipiter striatus,raptors,,0
+cooper's hawk,accipiters,accipitriformes,accipitridae,accipiter cooperii,raptors,,0
+northern goshawk,accipiters,accipitriformes,accipitridae,accipiter gentilis,raptors,,0
+bald eagle,eagles,accipitriformes,accipitridae,haliaeetus leucocephalus,raptors,,0
+harris's hawk,hawks,accipitriformes,accipitridae,parabuteo unicinctus,hawks,,0
+white-tailed hawk,hawks,accipitriformes,accipitridae,geranoaetus albicaudatus,hawks,,0
+gray hawk,hawks,accipitriformes,accipitridae,buteo plagiatus,hawks,,0
+red-shouldered hawk,hawks,accipitriformes,accipitridae,buteo lineatus,hawks,,0
+broad-winged hawk,hawks,accipitriformes,accipitridae,buteo platypterus,hawks,,0
+swainson's hawk,hawks,accipitriformes,accipitridae,buteo swainsoni,hawks,,0
+zone-tailed hawk,hawks,accipitriformes,accipitridae,buteo albonotatus,hawks,,0
+red-tailed hawk,hawks,accipitriformes,accipitridae,buteo jamaicensis,hawks,,0
+rough-legged hawk,hawks,accipitriformes,accipitridae,buteo lagopus,hawks,,0
+ferruginous hawk,hawks,accipitriformes,accipitridae,buteo regalis,hawks,,0
+yellow rail,rails,gruiformes,rallidae,coturnicops noveboracensis,rails,,0
+black rail,rails,gruiformes,rallidae,laterallus jamaicensis,rails,,0
+ridgway's rail,rails,gruiformes,rallidae,rallus obsoletus,rails,,0
+king rail,rails,gruiformes,rallidae,rallus elegans,rails,,0
+clapper rail,rails,gruiformes,rallidae,rallus crepitans,rails,,0
+virginia rail,rails,gruiformes,rallidae,rallus limicola,rails,,0
+sora,rails,gruiformes,rallidae,porzana carolina,rails,,0
+purple gallinule,rails,gruiformes,rallidae,porphyrio martinica,rails,,0
+common gallinule,rails,gruiformes,rallidae,gallinula galeata,rails,,0
+american coot,rails,gruiformes,rallidae,fulica americana,rails,,0
+limpkin,limpkins,gruiformes,aramidae,aramus guarauna,cranes,,0
+sandhill crane,cranes,gruiformes,gruidae,antigone canadensis,cranes,,0
+whooping crane,cranes,gruiformes,gruidae,grus americana,cranes,,0
+black-necked stilt,shorebirds,charadriiformes,recurvirostridae,himantopus mexicanus,shorebirds,,0
+american avocet,shorebirds,charadriiformes,recurvirostridae,recurvirostra americana,shorebirds,,0
+american oystercatcher,shorebirds,charadriiformes,haematopodidae,haematopus palliatus,shorebirds,,0
+black oystercatcher,shorebirds,charadriiformes,haematopodidae,haematopus bachmani,shorebirds,,0
+black-bellied plover,plovers,charadriiformes,charadriidae,pluvialis squatarola,shorebirds,,0
+american golden-plover,plovers,charadriiformes,charadriidae,pluvialis dominica,shorebirds,,0
+pacific golden-plover,plovers,charadriiformes,charadriidae,pluvialis fulva,shorebirds,,0
+snowy plover,plovers,charadriiformes,charadriidae,charadrius nivosus,shorebirds,,0
+wilson's plover,plovers,charadriiformes,charadriidae,charadrius wilsonia,shorebirds,,0
+semipalmated plover,plovers,charadriiformes,charadriidae,charadrius semipalmatus,shorebirds,,0
+piping plover,plovers,charadriiformes,charadriidae,charadrius melodus,shorebirds,,0
+killdeer,plovers,charadriiformes,charadriidae,charadrius vociferus,shorebirds,,0
+mountain plover,plovers,charadriiformes,charadriidae,charadrius montanus,shorebirds,,0
+upland sandpiper,shorebirds,charadriiformes,scolopacidae,bartramia longicauda,shorebirds,,0
+whimbrel,shorebirds,charadriiformes,scolopacidae,numenius phaeopus,shorebirds,,0
+long-billed curlew,shorebirds,charadriiformes,scolopacidae,numenius americanus,shorebirds,,0
+hudsonian godwit,shorebirds,charadriiformes,scolopacidae,limosa haemastica,shorebirds,,0
+marbled godwit,shorebirds,charadriiformes,scolopacidae,limosa fedoa,shorebirds,,0
+ruddy turnstone,shorebirds,charadriiformes,scolopacidae,arenaria interpres,shorebirds,,0
+black turnstone,shorebirds,charadriiformes,scolopacidae,arenaria melanocephala,shorebirds,,0
+red knot,sandpipers,charadriiformes,scolopacidae,calidris canutus,sandpipers,,0
+surfbird,sandpipers,charadriiformes,scolopacidae,calidris virgata,sandpipers,,0
+stilt sandpiper,sandpipers,charadriiformes,scolopacidae,calidris himantopus,sandpipers,,0
+sanderling,sandpipers,charadriiformes,scolopacidae,calidris alba,sandpipers,,0
+dunlin,sandpipers,charadriiformes,scolopacidae,calidris alpina,sandpipers,,0
+rock sandpiper,sandpipers,charadriiformes,scolopacidae,calidris ptilocnemis,sandpipers,,0
+purple sandpiper,sandpipers,charadriiformes,scolopacidae,calidris maritima,sandpipers,,0
+baird's sandpiper,sandpipers,charadriiformes,scolopacidae,calidris bairdii,sandpipers,,0
+least sandpiper,sandpipers,charadriiformes,scolopacidae,calidris minutilla,sandpipers,,0
+white-rumped sandpiper,sandpipers,charadriiformes,scolopacidae,calidris fuscicollis,sandpipers,,0
+buff-breasted sandpiper,sandpipers,charadriiformes,scolopacidae,calidris subruficollis,sandpipers,,0
+pectoral sandpiper,sandpipers,charadriiformes,scolopacidae,calidris melanotos,sandpipers,,0
+semipalmated sandpiper,sandpipers,charadriiformes,scolopacidae,calidris pusilla,sandpipers,,0
+western sandpiper,sandpipers,charadriiformes,scolopacidae,calidris mauri,sandpipers,,0
+short-billed dowitcher,sandpipers,charadriiformes,scolopacidae,limnodromus griseus,sandpipers,,0
+long-billed dowitcher,sandpipers,charadriiformes,scolopacidae,limnodromus scolopaceus,sandpipers,,0
+american woodcock,shorebirds,charadriiformes,scolopacidae,scolopax minor,shorebirds,,0
+wilson's snipe,shorebirds,charadriiformes,scolopacidae,gallinago delicata,shorebirds,,0
+wilson's phalarope,shorebirds,charadriiformes,scolopacidae,phalaropus tricolor,shorebirds,,0
+spotted sandpiper,sandpipers,charadriiformes,scolopacidae,actitis macularius,sandpipers,,0
+solitary sandpiper,sandpipers,charadriiformes,scolopacidae,tringa solitaria,sandpipers,,0
+wandering tattler,shorebirds,charadriiformes,scolopacidae,tringa incana,shorebirds,,0
+greater yellowlegs,sandpipers,charadriiformes,scolopacidae,tringa melanoleuca,sandpipers,,0
+willet,sandpipers,charadriiformes,scolopacidae,tringa semipalmata,sandpipers,,0
+lesser yellowlegs,sandpipers,charadriiformes,scolopacidae,tringa flavipes,sandpipers,,0
+dovekie,auks,charadriiformes,alcidae,alle alle,auks,,0
+common murre,auks,charadriiformes,alcidae,uria aalge,auks,,0
+thick-billed murre,auks,charadriiformes,alcidae,uria lomvia,auks,,0
+razorbill,auks,charadriiformes,alcidae,alca torda,auks,,0
+black guillemot,auks,charadriiformes,alcidae,cepphus grylle,auks,,0
+pigeon guillemot,auks,charadriiformes,alcidae,cepphus columba,auks,,0
+marbled murrelet,auks,charadriiformes,alcidae,brachyramphus marmoratus,auks,,0
+ancient murrelet,auks,charadriiformes,alcidae,synthliboramphus antiquus,auks,,0
+cassin's auklet,auks,charadriiformes,alcidae,ptychoramphus aleuticus,auks,,0
+parakeet auklet,auks,charadriiformes,alcidae,aethia psittacula,auks,,0
+rhinoceros auklet,auks,charadriiformes,alcidae,cerorhinca monocerata,auks,,0
+atlantic puffin,auks,charadriiformes,alcidae,fratercula arctica,auks,,0
+horned puffin,auks,charadriiformes,alcidae,fratercula corniculata,auks,,0
+tufted puffin,auks,charadriiformes,alcidae,fratercula cirrhata,auks,,0
+black-legged kittiwake,gulls,charadriiformes,laridae,rissa tridactyla,gulls,,0
+ivory gull,gulls,charadriiformes,laridae,pagophila eburnea,gulls,,0
+sabine's gull,gulls,charadriiformes,laridae,xema sabini,gulls,,0
+bonaparte's gull,gulls,charadriiformes,laridae,chroicocephalus philadelphia,gulls,,0
+black-headed gull,gulls,charadriiformes,laridae,chroicocephalus ridibundus,gulls,,0
+little gull,gulls,charadriiformes,laridae,hydrocoloeus minutus,gulls,,0
+ross's gull,gulls,charadriiformes,laridae,rhodostethia rosea,gulls,,0
+laughing gull,gulls,charadriiformes,laridae,leucophaeus atricilla,gulls,,0
+franklin's gull,gulls,charadriiformes,laridae,leucophaeus pipixcan,gulls,,0
+heermann's gull,gulls,charadriiformes,laridae,larus heermanni,gulls,,0
+mew gull,gulls,charadriiformes,laridae,larus canus,gulls,,0
+ring-billed gull,gulls,charadriiformes,laridae,larus delawarensis,gulls,,0
+western gull,gulls,charadriiformes,laridae,larus occidentalis,gulls,,0
+california gull,gulls,charadriiformes,laridae,larus californicus,gulls,,0
+herring gull,gulls,charadriiformes,laridae,larus argentatus,gulls,,0
+iceland gull,gulls,charadriiformes,laridae,larus glaucoides,gulls,,0
+lesser black-backed gull,gulls,charadriiformes,laridae,larus fuscus,gulls,,0
+glaucous-winged gull,gulls,charadriiformes,laridae,larus glaucescens,gulls,,0
+glaucous gull,gulls,charadriiformes,laridae,larus hyperboreus,gulls,,0
+great black-backed gull,gulls,charadriiformes,laridae,larus marinus,gulls,,0
+least tern,terns,charadriiformes,laridae,sternula antillarum,terns,,0
+gull-billed tern,terns,charadriiformes,laridae,gelochelidon nilotica,terns,,0
+caspian tern,terns,charadriiformes,laridae,hydroprogne caspia,terns,,0
+black tern,terns,charadriiformes,laridae,chlidonias niger,terns,,0
+roseate tern,terns,charadriiformes,laridae,sterna dougallii,terns,,0
+common tern,terns,charadriiformes,laridae,sterna hirundo,terns,,0
+arctic tern,terns,charadriiformes,laridae,sterna paradisaea,terns,,0
+forster's tern,terns,charadriiformes,laridae,sterna forsteri,terns,,0
+royal tern,terns,charadriiformes,laridae,thalasseus maximus,terns,,0
+sandwich tern,terns,charadriiformes,laridae,thalasseus sandvicensis,terns,,0
+elegant tern,terns,charadriiformes,laridae,thalasseus elegans,terns,,0
+black skimmer,skimmers,charadriiformes,laridae,rynchops niger,terns,,0
+rock pigeon,pigeons,columbiformes,columbidae,columba livia,doves,,0
+white-crowned pigeon,pigeons,columbiformes,columbidae,patagioenas leucocephala,doves,,0
+band-tailed pigeon,pigeons,columbiformes,columbidae,patagioenas fasciata,doves,,0
+eurasian collared-dove,doves,columbiformes,columbidae,streptopelia decaocto,doves,,0
+african collared-dove,doves,columbiformes,columbidae,streptopelia roseogrisea,doves,,0
+inca dove,doves,columbiformes,columbidae,columbina inca,doves,,0
+common ground-dove,doves,columbiformes,columbidae,columbina passerina,doves,,0
+white-tipped dove,doves,columbiformes,columbidae,leptotila verreauxi,doves,,0
+white-winged dove,doves,columbiformes,columbidae,zenaida asiatica,doves,,0
+mourning dove,doves,columbiformes,columbidae,zenaida macroura,doves,,0
+smooth-billed ani,cuckoos,cuculiformes,cuculidae,crotophaga ani,oddballs,,0
+groove-billed ani,cuckoos,cuculiformes,cuculidae,crotophaga sulcirostris,oddballs,,0
+greater roadrunner,cuckoos,cuculiformes,cuculidae,geococcyx californianus,oddballs,,0
+yellow-billed cuckoo,cuckoos,cuculiformes,cuculidae,coccyzus americanus,oddballs,,0
+mangrove cuckoo,cuckoos,cuculiformes,cuculidae,coccyzus minor,oddballs,,0
+black-billed cuckoo,cuckoos,cuculiformes,cuculidae,coccyzus erythropthalmus,oddballs,,0
+barn owl,owls,strigiformes,tytonidae,tyto alba,owls,,0
+flammulated owl,owls,strigiformes,strigidae,psiloscops flammeolus,owls,,0
+western screech-owl,owls,strigiformes,strigidae,megascops kennicottii,owls,,0
+eastern screech-owl,owls,strigiformes,strigidae,megascops asio,owls,,0
+great horned owl,owls,strigiformes,strigidae,bubo virginianus,owls,,0
+snowy owl,owls,strigiformes,strigidae,bubo scandiacus,owls,,0
+northern hawk owl,owls,strigiformes,strigidae,surnia ulula,owls,,0
+northern pygmy-owl,owls,strigiformes,strigidae,glaucidium gnoma,owls,,0
+burrowing owl,owls,strigiformes,strigidae,athene cunicularia,owls,,0
+spotted owl,owls,strigiformes,strigidae,strix occidentalis,owls,,0
+barred owl,owls,strigiformes,strigidae,strix varia,owls,,0
+great gray owl,owls,strigiformes,strigidae,strix nebulosa,owls,,0
+long-eared owl,owls,strigiformes,strigidae,asio otus,owls,,0
+short-eared owl,owls,strigiformes,strigidae,asio flammeus,owls,,0
+boreal owl,owls,strigiformes,strigidae,aegolius funereus,owls,,0
+northern saw-whet owl,owls,strigiformes,strigidae,aegolius acadicus,owls,,0
+lesser nighthawk,nightjars,caprimulgiformes,caprimulgidae,chordeiles acutipennis,swallows,,0
+common nighthawk,nightjars,caprimulgiformes,caprimulgidae,chordeiles minor,swallows,,0
+common pauraque,nightjars,caprimulgiformes,caprimulgidae,nyctidromus albicollis,swallows,,0
+common poorwill,nightjars,caprimulgiformes,caprimulgidae,phalaenoptilus nuttallii,swallows,,0
+chuck-will's-widow,nightjars,caprimulgiformes,caprimulgidae,antrostomus carolinensis,swallows,,0
+eastern whip-poor-will,nightjars,caprimulgiformes,caprimulgidae,antrostomus vociferus,swallows,,0
+chimney swift,swifts,caprimulgiformes,apodidae,chaetura pelagica,swallows,,0
+vaux's swift,swifts,caprimulgiformes,apodidae,chaetura vauxi,swallows,,0
+white-throated swift,swifts,caprimulgiformes,apodidae,aeronautes saxatalis,swallows,,0
+rivoli's hummingbird,hummingbirds,caprimulgiformes,trochilidae,eugenes fulgens,hummingbirds,,0
+blue-throated hummingbird,hummingbirds,caprimulgiformes,trochilidae,lampornis clemenciae,hummingbirds,,0
+lucifer hummingbird,hummingbirds,caprimulgiformes,trochilidae,calothorax lucifer,hummingbirds,,0
+ruby-throated hummingbird,hummingbirds,caprimulgiformes,trochilidae,archilochus colubris,hummingbirds,,0
+black-chinned hummingbird,hummingbirds,caprimulgiformes,trochilidae,archilochus alexandri,hummingbirds,,0
+anna's hummingbird,hummingbirds,caprimulgiformes,trochilidae,calypte anna,hummingbirds,,0
+costa's hummingbird,hummingbirds,caprimulgiformes,trochilidae,calypte costae,hummingbirds,,0
+broad-tailed hummingbird,hummingbirds,caprimulgiformes,trochilidae,selasphorus platycercus,hummingbirds,,0
+rufous hummingbird,hummingbirds,caprimulgiformes,trochilidae,selasphorus rufus,hummingbirds,,0
+allen's hummingbird,hummingbirds,caprimulgiformes,trochilidae,selasphorus sasin,hummingbirds,,0
+calliope hummingbird,hummingbirds,caprimulgiformes,trochilidae,selasphorus calliope,hummingbirds,,0
+broad-billed hummingbird,hummingbirds,caprimulgiformes,trochilidae,cynanthus latirostris,hummingbirds,,0
+buff-bellied hummingbird,hummingbirds,caprimulgiformes,trochilidae,amazilia yucatanensis,hummingbirds,,0
+elegant trogon,trogons,trogoniformes,trogonidae,trogon elegans,oddballs,,0
+belted kingfisher,kingfishers,coraciiformes,alcedinidae,megaceryle alcyon,oddballs,,0
+lewis's woodpecker,woodpeckers,piciformes,picidae,melanerpes lewis,woodpeckers,,0
+red-headed woodpecker,woodpeckers,piciformes,picidae,melanerpes erythrocephalus,woodpeckers,,0
+acorn woodpecker,woodpeckers,piciformes,picidae,melanerpes formicivorus,woodpeckers,,0
+gila woodpecker,woodpeckers,piciformes,picidae,melanerpes uropygialis,woodpeckers,,0
+golden-fronted woodpecker,woodpeckers,piciformes,picidae,melanerpes aurifrons,woodpeckers,,0
+red-bellied woodpecker,woodpeckers,piciformes,picidae,melanerpes carolinus,woodpeckers,,0
+williamson's sapsucker,woodpeckers,piciformes,picidae,sphyrapicus thyroideus,woodpeckers,,0
+yellow-bellied sapsucker,woodpeckers,piciformes,picidae,sphyrapicus varius,woodpeckers,,0
+red-naped sapsucker,woodpeckers,piciformes,picidae,sphyrapicus nuchalis,woodpeckers,,0
+red-breasted sapsucker,woodpeckers,piciformes,picidae,sphyrapicus ruber,woodpeckers,,0
+ladder-backed woodpecker,woodpeckers,piciformes,picidae,picoides scalaris,woodpeckers,,0
+nuttall's woodpecker,woodpeckers,piciformes,picidae,picoides nuttallii,woodpeckers,,0
+downy woodpecker,woodpeckers,piciformes,picidae,picoides pubescens,woodpeckers,,0
+hairy woodpecker,woodpeckers,piciformes,picidae,picoides villosus,woodpeckers,,0
+arizona woodpecker,woodpeckers,piciformes,picidae,picoides arizonae,woodpeckers,,0
+red-cockaded woodpecker,woodpeckers,piciformes,picidae,picoides borealis,woodpeckers,,0
+white-headed woodpecker,woodpeckers,piciformes,picidae,picoides albolarvatus,woodpeckers,,0
+american three-toed woodpecker,woodpeckers,piciformes,picidae,picoides dorsalis,woodpeckers,,0
+black-backed woodpecker,woodpeckers,piciformes,picidae,picoides arcticus,woodpeckers,,0
+northern flicker,woodpeckers,piciformes,picidae,colaptes auratus,woodpeckers,,0
+gilded flicker,woodpeckers,piciformes,picidae,colaptes chrysoides,woodpeckers,,0
+pileated woodpecker,woodpeckers,piciformes,picidae,dryocopus pileatus,woodpeckers,,0
+ivory-billed woodpecker,woodpeckers,piciformes,picidae,campephilus principalis,woodpeckers,,0
+crested caracara,caracaras,falconiformes,falconidae,caracara cheriway,hawks,,0
+american kestrel,falcons,falconiformes,falconidae,falco sparverius,hawks,,0
+merlin,falcons,falconiformes,falconidae,falco columbarius,hawks,,0
+gyrfalcon,falcons,falconiformes,falconidae,falco rusticolus,hawks,,0
+peregrine falcon,falcons,falconiformes,falconidae,falco peregrinus,hawks,,0
+prairie falcon,falcons,falconiformes,falconidae,falco mexicanus,hawks,,0
+monk parakeet,parrots,psittaciformes,psittacidae,myiopsitta monachus,mimids,,0
+olive-sided flycatcher,flycatchers,passeriformes,tyrannidae,contopus cooperi,flycatchers,,0
+greater pewee,flycatchers,passeriformes,tyrannidae,contopus pertinax,flycatchers,,0
+western wood-pewee,flycatchers,passeriformes,tyrannidae,contopus sordidulus,flycatchers,,0
+eastern wood-pewee,flycatchers,passeriformes,tyrannidae,contopus virens,flycatchers,,0
+yellow-bellied flycatcher,flycatchers,passeriformes,tyrannidae,empidonax flaviventris,empids,,0
+acadian flycatcher,flycatchers,passeriformes,tyrannidae,empidonax virescens,empids,,0
+alder flycatcher,flycatchers,passeriformes,tyrannidae,empidonax alnorum,empids,,0
+willow flycatcher,flycatchers,passeriformes,tyrannidae,empidonax traillii,empids,,0
+least flycatcher,flycatchers,passeriformes,tyrannidae,empidonax minimus,empids,,0
+hammond's flycatcher,flycatchers,passeriformes,tyrannidae,empidonax hammondii,empids,,0
+gray flycatcher,flycatchers,passeriformes,tyrannidae,empidonax wrightii,empids,,0
+dusky flycatcher,flycatchers,passeriformes,tyrannidae,empidonax oberholseri,empids,,0
+pacific-slope flycatcher,flycatchers,passeriformes,tyrannidae,empidonax difficilis,empids,,0
+cordilleran flycatcher,flycatchers,passeriformes,tyrannidae,empidonax occidentalis,empids,,0
+buff-breasted flycatcher,flycatchers,passeriformes,tyrannidae,empidonax fulvifrons,empids,,0
+black phoebe,flycatchers,passeriformes,tyrannidae,sayornis nigricans,flycatchers,,0
+eastern phoebe,flycatchers,passeriformes,tyrannidae,sayornis phoebe,flycatchers,,0
+say's phoebe,flycatchers,passeriformes,tyrannidae,sayornis saya,flycatchers,,0
+vermilion flycatcher,flycatchers,passeriformes,tyrannidae,pyrocephalus rubinus,flycatchers,,0
+ash-throated flycatcher,flycatchers,passeriformes,tyrannidae,myiarchus cinerascens,flycatchers,,0
+great crested flycatcher,flycatchers,passeriformes,tyrannidae,myiarchus crinitus,flycatchers,,0
+great kiskadee,flycatchers,passeriformes,tyrannidae,pitangus sulphuratus,flycatchers,,0
+tropical kingbird,flycatchers,passeriformes,tyrannidae,tyrannus melancholicus,flycatchers,,0
+couch's kingbird,flycatchers,passeriformes,tyrannidae,tyrannus couchii,flycatchers,,0
+cassin's kingbird,flycatchers,passeriformes,tyrannidae,tyrannus vociferans,flycatchers,,0
+western kingbird,flycatchers,passeriformes,tyrannidae,tyrannus verticalis,flycatchers,,0
+eastern kingbird,flycatchers,passeriformes,tyrannidae,tyrannus tyrannus,flycatchers,,0
+scissor-tailed flycatcher,flycatchers,passeriformes,tyrannidae,tyrannus forficatus,flycatchers,,0
+loggerhead shrike,shrikes,passeriformes,laniidae,lanius ludovicianus,oddballs,,0
+northern shrike,shrikes,passeriformes,laniidae,lanius borealis,oddballs,,0
+black-capped vireo,vireos,passeriformes,vireonidae,vireo atricapilla,vireos,,0
+white-eyed vireo,vireos,passeriformes,vireonidae,vireo griseus,vireos,,0
+bell's vireo,vireos,passeriformes,vireonidae,vireo bellii,vireos,,0
+gray vireo,vireos,passeriformes,vireonidae,vireo vicinior,vireos,,0
+hutton's vireo,vireos,passeriformes,vireonidae,vireo huttoni,vireos,,0
+yellow-throated vireo,vireos,passeriformes,vireonidae,vireo flavifrons,vireos,,0
+cassin's vireo,vireos,passeriformes,vireonidae,vireo cassinii,vireos,,0
+blue-headed vireo,vireos,passeriformes,vireonidae,vireo solitarius,vireos,,0
+plumbeous vireo,vireos,passeriformes,vireonidae,vireo plumbeus,vireos,,0
+philadelphia vireo,vireos,passeriformes,vireonidae,vireo philadelphicus,vireos,,0
+warbling vireo,vireos,passeriformes,vireonidae,vireo gilvus,vireos,,0
+red-eyed vireo,vireos,passeriformes,vireonidae,vireo olivaceus,vireos,,0
+black-whiskered vireo,vireos,passeriformes,vireonidae,vireo altiloquus,vireos,,0
+gray jay,jays,passeriformes,corvidae,perisoreus canadensis,corvids,,0
+green jay,jays,passeriformes,corvidae,cyanocorax yncas,corvids,,0
+pinyon jay,jays,passeriformes,corvidae,gymnorhinus cyanocephalus,corvids,,0
+steller's jay,jays,passeriformes,corvidae,cyanocitta stelleri,corvids,,0
+blue jay,jays,passeriformes,corvidae,cyanocitta cristata,corvids,,0
+florida scrub-jay,jays,passeriformes,corvidae,aphelocoma coerulescens,corvids,,0
+california scrub-jay,jays,passeriformes,corvidae,aphelocoma californica,corvids,,0
+woodhouse's scrub-jay,jays,passeriformes,corvidae,aphelocoma woodhouseii,corvids,,0
+mexican jay,jays,passeriformes,corvidae,aphelocoma wollweberi,corvids,,0
+black-billed magpie,magpies,passeriformes,corvidae,pica hudsonia,corvids,,0
+yellow-billed magpie,magpies,passeriformes,corvidae,pica nuttalli,corvids,,0
+clark's nutcracker,nutcrackers,passeriformes,corvidae,nucifraga columbiana,corvids,,0
+american crow,crows,passeriformes,corvidae,corvus brachyrhynchos,corvids,,0
+northwestern crow,crows,passeriformes,corvidae,corvus caurinus,corvids,,0
+fish crow,crows,passeriformes,corvidae,corvus ossifragus,corvids,,0
+chihuahuan raven,ravens,passeriformes,corvidae,corvus cryptoleucus,corvids,,0
+common raven,ravens,passeriformes,corvidae,corvus corax,corvids,,0
+horned lark,larks,passeriformes,alaudidae,eremophila alpestris,open_areas,,0
+northern rough-winged swallow,swallows,passeriformes,hirundinidae,stelgidopteryx serripennis,swallows,,0
+purple martin,swallows,passeriformes,hirundinidae,progne subis,swallows,,0
+tree swallow,swallows,passeriformes,hirundinidae,tachycineta bicolor,swallows,,0
+violet-green swallow,swallows,passeriformes,hirundinidae,tachycineta thalassina,swallows,,0
+bank swallow,swallows,passeriformes,hirundinidae,riparia riparia,swallows,,0
+barn swallow,swallows,passeriformes,hirundinidae,hirundo rustica,swallows,,0
+cliff swallow,swallows,passeriformes,hirundinidae,petrochelidon pyrrhonota,swallows,,0
+cave swallow,swallows,passeriformes,hirundinidae,petrochelidon fulva,swallows,,0
+carolina chickadee,chickadees,passeriformes,paridae,poecile carolinensis,chickadees,,0
+black-capped chickadee,chickadees,passeriformes,paridae,poecile atricapillus,chickadees,,0
+mountain chickadee,chickadees,passeriformes,paridae,poecile gambeli,chickadees,,0
+chestnut-backed chickadee,chickadees,passeriformes,paridae,poecile rufescens,chickadees,,0
+boreal chickadee,chickadees,passeriformes,paridae,poecile hudsonicus,chickadees,,0
+bridled titmouse,titmice,passeriformes,paridae,baeolophus wollweberi,chickadees,,0
+oak titmouse,titmice,passeriformes,paridae,baeolophus inornatus,chickadees,,0
+juniper titmouse,titmice,passeriformes,paridae,baeolophus ridgwayi,chickadees,,0
+tufted titmouse,titmice,passeriformes,paridae,baeolophus bicolor,chickadees,,0
+black-crested titmouse,titmice,passeriformes,paridae,baeolophus atricristatus,chickadees,,0
+verdin,verdins,passeriformes,remizidae,auriparus flaviceps,small_birds,,0
+bushtit,bushtits,passeriformes,aegithalidae,psaltriparus minimus,small_birds,,0
+red-breasted nuthatch,nuthatches,passeriformes,sittidae,sitta canadensis,small_birds,,0
+white-breasted nuthatch,nuthatches,passeriformes,sittidae,sitta carolinensis,small_birds,,0
+pygmy nuthatch,nuthatches,passeriformes,sittidae,sitta pygmaea,small_birds,,0
+brown-headed nuthatch,nuthatches,passeriformes,sittidae,sitta pusilla,small_birds,,0
+brown creeper,creepers,passeriformes,certhiidae,certhia americana,small_birds,,0
+rock wren,wrens,passeriformes,troglodytidae,salpinctes obsoletus,wrens,,0
+canyon wren,wrens,passeriformes,troglodytidae,catherpes mexicanus,wrens,,0
+house wren,wrens,passeriformes,troglodytidae,troglodytes aedon,wrens,,0
+pacific wren,wrens,passeriformes,troglodytidae,troglodytes pacificus,wrens,,0
+winter wren,wrens,passeriformes,troglodytidae,troglodytes hiemalis,wrens,,0
+sedge wren,wrens,passeriformes,troglodytidae,cistothorus platensis,wrens,,0
+marsh wren,wrens,passeriformes,troglodytidae,cistothorus palustris,wrens,,0
+carolina wren,wrens,passeriformes,troglodytidae,thryothorus ludovicianus,wrens,,0
+bewick's wren,wrens,passeriformes,troglodytidae,thryomanes bewickii,wrens,,0
+cactus wren,wrens,passeriformes,troglodytidae,campylorhynchus brunneicapillus,wrens,,0
+blue-gray gnatcatcher,gnatcatchers,passeriformes,polioptilidae,polioptila caerulea,small_birds,,0
+black-tailed gnatcatcher,gnatcatchers,passeriformes,polioptilidae,polioptila melanura,small_birds,,0
+american dipper,dippers,passeriformes,cinclidae,cinclus mexicanus,wrens,,0
+golden-crowned kinglet,kinglets,passeriformes,regulidae,regulus satrapa,small_birds,,0
+ruby-crowned kinglet,kinglets,passeriformes,regulidae,regulus calendula,small_birds,,0
+arctic warbler,old world warblers,passeriformes,phylloscopidae,phylloscopus borealis,small_birds,,0
+wrentit,wrentits,passeriformes,paradoxornithidae,chamaea fasciata,wrens,,0
+bluethroat,thrushes,passeriformes,muscicapidae,luscinia svecica,thrushes,,0
+eastern bluebird,thrushes,passeriformes,turdidae,sialia sialis,thrushes,,0
+western bluebird,thrushes,passeriformes,turdidae,sialia mexicana,thrushes,,0
+mountain bluebird,thrushes,passeriformes,turdidae,sialia currucoides,thrushes,,0
+townsend's solitaire,thrushes,passeriformes,turdidae,myadestes townsendi,thrushes,,0
+veery,thrushes,passeriformes,turdidae,catharus fuscescens,thrushes,,0
+gray-cheeked thrush,thrushes,passeriformes,turdidae,catharus minimus,thrushes,,0
+bicknell's thrush,thrushes,passeriformes,turdidae,catharus bicknelli,thrushes,,0
+swainson's thrush,thrushes,passeriformes,turdidae,catharus ustulatus,thrushes,,0
+hermit thrush,thrushes,passeriformes,turdidae,catharus guttatus,thrushes,,0
+wood thrush,thrushes,passeriformes,turdidae,hylocichla mustelina,thrushes,,0
+american robin,thrushes,passeriformes,turdidae,turdus migratorius,thrushes,,0
+varied thrush,thrushes,passeriformes,turdidae,ixoreus naevius,thrushes,,0
+gray catbird,catbirds,passeriformes,mimidae,dumetella carolinensis,mimids,,0
+curve-billed thrasher,thrashers,passeriformes,mimidae,toxostoma curvirostre,mimids,,0
+brown thrasher,thrashers,passeriformes,mimidae,toxostoma rufum,mimids,,0
+long-billed thrasher,thrashers,passeriformes,mimidae,toxostoma longirostre,mimids,,0
+bendire's thrasher,thrashers,passeriformes,mimidae,toxostoma bendirei,mimids,,0
+california thrasher,thrashers,passeriformes,mimidae,toxostoma redivivum,mimids,,0
+leconte's thrasher,thrashers,passeriformes,mimidae,toxostoma lecontei,mimids,,0
+crissal thrasher,thrashers,passeriformes,mimidae,toxostoma crissale,mimids,,0
+sage thrasher,thrashers,passeriformes,mimidae,oreoscoptes montanus,mimids,,0
+northern mockingbird,mockingbirds,passeriformes,mimidae,mimus polyglottos,mimids,,0
+european starling,starlings,passeriformes,sturnidae,sturnus vulgaris,oddballs,,0
+american pipit,pipits,passeriformes,motacillidae,anthus rubescens,open_areas,,0
+sprague's pipit,pipits,passeriformes,motacillidae,anthus spragueii,open_areas,,0
+bohemian waxwing,waxwings,passeriformes,bombycillidae,bombycilla garrulus,oddballs,,0
+cedar waxwing,waxwings,passeriformes,bombycillidae,bombycilla cedrorum,oddballs,,0
+phainopepla,phainopepla,passeriformes,ptiliogonatidae,phainopepla nitens,oddballs,,0
+lapland longspur,longspurs,passeriformes,calcariidae,calcarius lapponicus,open_areas,,0
+chestnut-collared longspur,longspurs,passeriformes,calcariidae,calcarius ornatus,open_areas,,0
+smith's longspur,longspurs,passeriformes,calcariidae,calcarius pictus,open_areas,,0
+mccown's longspur,longspurs,passeriformes,calcariidae,rhynchophanes mccownii,open_areas,,0
+snow bunting,buntings,passeriformes,calcariidae,plectrophenax nivalis,open_areas,,0
+ovenbird,warblers,passeriformes,parulidae,seiurus aurocapilla,warblers,,0
+worm-eating warbler,warblers,passeriformes,parulidae,helmitheros vermivorum,warblers,,0
+louisiana waterthrush,warblers,passeriformes,parulidae,parkesia motacilla,warblers,,0
+northern waterthrush,warblers,passeriformes,parulidae,parkesia noveboracensis,warblers,,0
+golden-winged warbler,warblers,passeriformes,parulidae,vermivora chrysoptera,warblers,,0
+blue-winged warbler,warblers,passeriformes,parulidae,vermivora cyanoptera,warblers,,0
+black-and-white warbler,warblers,passeriformes,parulidae,mniotilta varia,warblers,,0
+prothonotary warbler,warblers,passeriformes,parulidae,protonotaria citrea,warblers,,0
+swainson's warbler,warblers,passeriformes,parulidae,limnothlypis swainsonii,warblers,,0
+tennessee warbler,warblers,passeriformes,parulidae,oreothlypis peregrina,warblers,,0
+orange-crowned warbler,warblers,passeriformes,parulidae,oreothlypis celata,warblers,,0
+lucy's warbler,warblers,passeriformes,parulidae,oreothlypis luciae,warblers,,0
+nashville warbler,warblers,passeriformes,parulidae,oreothlypis ruficapilla,warblers,,0
+virginia's warbler,warblers,passeriformes,parulidae,oreothlypis virginiae,warblers,,0
+connecticut warbler,warblers,passeriformes,parulidae,oporornis agilis,warblers,,0
+macgillivray's warbler,warblers,passeriformes,parulidae,geothlypis tolmiei,warblers,,0
+mourning warbler,warblers,passeriformes,parulidae,geothlypis philadelphia,warblers,,0
+kentucky warbler,warblers,passeriformes,parulidae,geothlypis formosa,warblers,,0
+common yellowthroat,warblers,passeriformes,parulidae,geothlypis trichas,warblers,,0
+hooded warbler,warblers,passeriformes,parulidae,setophaga citrina,setophaga,,0
+american redstart,warblers,passeriformes,parulidae,setophaga ruticilla,setophaga,,0
+kirtland's warbler,warblers,passeriformes,parulidae,setophaga kirtlandii,setophaga,,0
+cape may warbler,warblers,passeriformes,parulidae,setophaga tigrina,setophaga,,0
+cerulean warbler,warblers,passeriformes,parulidae,setophaga cerulea,setophaga,,0
+northern parula,warblers,passeriformes,parulidae,setophaga americana,setophaga,,0
+magnolia warbler,warblers,passeriformes,parulidae,setophaga magnolia,setophaga,,0
+bay-breasted warbler,warblers,passeriformes,parulidae,setophaga castanea,setophaga,,0
+blackburnian warbler,warblers,passeriformes,parulidae,setophaga fusca,setophaga,,0
+yellow warbler,warblers,passeriformes,parulidae,setophaga petechia,setophaga,,0
+chestnut-sided warbler,warblers,passeriformes,parulidae,setophaga pensylvanica,setophaga,,0
+blackpoll warbler,warblers,passeriformes,parulidae,setophaga striata,setophaga,,0
+black-throated blue warbler,warblers,passeriformes,parulidae,setophaga caerulescens,setophaga,,0
+palm warbler,warblers,passeriformes,parulidae,setophaga palmarum,setophaga,,0
+pine warbler,warblers,passeriformes,parulidae,setophaga pinus,setophaga,,0
+yellow-rumped warbler,warblers,passeriformes,parulidae,setophaga coronata,setophaga,,0
+yellow-throated warbler,warblers,passeriformes,parulidae,setophaga dominica,setophaga,,0
+prairie warbler,warblers,passeriformes,parulidae,setophaga discolor,setophaga,,0
+grace's warbler,warblers,passeriformes,parulidae,setophaga graciae,setophaga,,0
+black-throated gray warbler,warblers,passeriformes,parulidae,setophaga nigrescens,setophaga,,0
+townsend's warbler,warblers,passeriformes,parulidae,setophaga townsendi,setophaga,,0
+hermit warbler,warblers,passeriformes,parulidae,setophaga occidentalis,setophaga,,0
+golden-cheeked warbler,warblers,passeriformes,parulidae,setophaga chrysoparia,setophaga,,0
+black-throated green warbler,warblers,passeriformes,parulidae,setophaga virens,setophaga,,0
+canada warbler,warblers,passeriformes,parulidae,cardellina canadensis,warblers,,0
+wilson's warbler,warblers,passeriformes,parulidae,cardellina pusilla,warblers,,0
+red-faced warbler,warblers,passeriformes,parulidae,cardellina rubrifrons,warblers,,0
+painted redstart,warblers,passeriformes,parulidae,myioborus pictus,warblers,,0
+rufous-winged sparrow,sparrows,passeriformes,passerellidae,peucaea carpalis,sparrows,,0
+botteri's sparrow,sparrows,passeriformes,passerellidae,peucaea botterii,sparrows,,0
+cassin's sparrow,sparrows,passeriformes,passerellidae,peucaea cassinii,sparrows,,0
+grasshopper sparrow,sparrows,passeriformes,passerellidae,ammodramus savannarum,sparrows,,0
+baird's sparrow,sparrows,passeriformes,passerellidae,ammodramus bairdii,sparrows,,0
+henslow's sparrow,sparrows,passeriformes,passerellidae,ammodramus henslowii,sparrows,,0
+leconte's sparrow,sparrows,passeriformes,passerellidae,ammodramus leconteii,sparrows,,0
+nelson's sparrow,sparrows,passeriformes,passerellidae,ammodramus nelsoni,sparrows,,0
+saltmarsh sparrow,sparrows,passeriformes,passerellidae,ammodramus caudacutus,sparrows,,0
+seaside sparrow,sparrows,passeriformes,passerellidae,ammodramus maritimus,sparrows,,0
+american tree sparrow,sparrows,passeriformes,passerellidae,spizelloides arborea,sparrows,,0
+chipping sparrow,sparrows,passeriformes,passerellidae,spizella passerina,sparrows,,0
+clay-colored sparrow,sparrows,passeriformes,passerellidae,spizella pallida,sparrows,,0
+field sparrow,sparrows,passeriformes,passerellidae,spizella pusilla,sparrows,,0
+brewer's sparrow,sparrows,passeriformes,passerellidae,spizella breweri,sparrows,,0
+black-throated sparrow,sparrows,passeriformes,passerellidae,amphispiza bilineata,sparrows,,0
+lark sparrow,sparrows,passeriformes,passerellidae,chondestes grammacus,sparrows,,0
+lark bunting,sparrows,passeriformes,passerellidae,calamospiza melanocorys,sparrows,,0
+fox sparrow,sparrows,passeriformes,passerellidae,passerella iliaca,sparrows,,0
+dark-eyed junco,sparrows,passeriformes,passerellidae,junco hyemalis,sparrows,,0
+white-crowned sparrow,sparrows,passeriformes,passerellidae,zonotrichia leucophrys,sparrows,,0
+golden-crowned sparrow,sparrows,passeriformes,passerellidae,zonotrichia atricapilla,sparrows,,0
+harris's sparrow,sparrows,passeriformes,passerellidae,zonotrichia querula,sparrows,,0
+white-throated sparrow,sparrows,passeriformes,passerellidae,zonotrichia albicollis,sparrows,,0
+sagebrush sparrow,sparrows,passeriformes,passerellidae,artemisiospiza nevadensis,sparrows,,0
+bell's sparrow,sparrows,passeriformes,passerellidae,artemisiospiza belli,sparrows,,0
+vesper sparrow,sparrows,passeriformes,passerellidae,pooecetes gramineus,sparrows,,0
+savannah sparrow,sparrows,passeriformes,passerellidae,passerculus sandwichensis,sparrows,,0
+song sparrow,sparrows,passeriformes,passerellidae,melospiza melodia,sparrows,,0
+lincoln's sparrow,sparrows,passeriformes,passerellidae,melospiza lincolnii,sparrows,,0
+swamp sparrow,sparrows,passeriformes,passerellidae,melospiza georgiana,sparrows,,0
+canyon towhee,towhees,passeriformes,passerellidae,melozone fusca,open_areas,,0
+abert's towhee,towhees,passeriformes,passerellidae,melozone aberti,open_areas,,0
+california towhee,towhees,passeriformes,passerellidae,melozone crissalis,open_areas,,0
+rufous-crowned sparrow,sparrows,passeriformes,passerellidae,aimophila ruficeps,sparrows,,0
+green-tailed towhee,towhees,passeriformes,passerellidae,pipilo chlorurus,open_areas,,0
+spotted towhee,towhees,passeriformes,passerellidae,pipilo maculatus,open_areas,,0
+eastern towhee,towhees,passeriformes,passerellidae,pipilo erythrophthalmus,open_areas,,1
+yellow-breasted chat,chats,passeriformes,icteriidae,icteria virens,mimids,,0
+hepatic tanager,cardinals,passeriformes,cardinalidae,piranga flava,finches,,0
+summer tanager,cardinals,passeriformes,cardinalidae,piranga rubra,finches,,0
+scarlet tanager,cardinals,passeriformes,cardinalidae,piranga olivacea,finches,,0
+western tanager,cardinals,passeriformes,cardinalidae,piranga ludoviciana,finches,,0
+northern cardinal,cardinals,passeriformes,cardinalidae,cardinalis cardinalis,finches,,0
+pyrrhuloxia,cardinals,passeriformes,cardinalidae,cardinalis sinuatus,finches,,0
+rose-breasted grosbeak,grosbeaks,passeriformes,cardinalidae,pheucticus ludovicianus,finches,,0
+black-headed grosbeak,grosbeaks,passeriformes,cardinalidae,pheucticus melanocephalus,finches,,0
+blue grosbeak,grosbeaks,passeriformes,cardinalidae,passerina caerulea,finches,,0
+lazuli bunting,buntings,passeriformes,cardinalidae,passerina amoena,open_areas,,0
+indigo bunting,buntings,passeriformes,cardinalidae,passerina cyanea,open_areas,,0
+varied bunting,buntings,passeriformes,cardinalidae,passerina versicolor,open_areas,,0
+painted bunting,buntings,passeriformes,cardinalidae,passerina ciris,open_areas,,0
+dickcissel,dickcissel,passeriformes,cardinalidae,spiza americana,open_areas,,0
+yellow-headed blackbird,blackbirds,passeriformes,icteridae,xanthocephalus xanthocephalus,blackbirds,,0
+bobolink,blackbirds,passeriformes,icteridae,dolichonyx oryzivorus,blackbirds,,0
+western meadowlark,meadowlarks,passeriformes,icteridae,sturnella neglecta,icterids,,0
+eastern meadowlark,meadowlarks,passeriformes,icteridae,sturnella magna,icterids,,0
+orchard oriole,orioles,passeriformes,icteridae,icterus spurius,icterids,,0
+hooded oriole,orioles,passeriformes,icteridae,icterus cucullatus,icterids,,0
+bullock's oriole,orioles,passeriformes,icteridae,icterus bullockii,icterids,,0
+spot-breasted oriole,orioles,passeriformes,icteridae,icterus pectoralis,icterids,,0
+altamira oriole,orioles,passeriformes,icteridae,icterus gularis,icterids,,0
+audubon's oriole,orioles,passeriformes,icteridae,icterus graduacauda,icterids,,0
+baltimore oriole,orioles,passeriformes,icteridae,icterus galbula,icterids,,0
+scott's oriole,orioles,passeriformes,icteridae,icterus parisorum,icterids,,0
+red-winged blackbird,blackbirds,passeriformes,icteridae,agelaius phoeniceus,blackbirds,,0
+tricolored blackbird,blackbirds,passeriformes,icteridae,agelaius tricolor,blackbirds,,0
+shiny cowbird,blackbirds,passeriformes,icteridae,molothrus bonariensis,blackbirds,,0
+bronzed cowbird,blackbirds,passeriformes,icteridae,molothrus aeneus,blackbirds,,0
+brown-headed cowbird,blackbirds,passeriformes,icteridae,molothrus ater,blackbirds,,0
+rusty blackbird,blackbirds,passeriformes,icteridae,euphagus carolinus,blackbirds,,0
+brewer's blackbird,blackbirds,passeriformes,icteridae,euphagus cyanocephalus,blackbirds,,0
+common grackle,blackbirds,passeriformes,icteridae,quiscalus quiscula,blackbirds,,0
+boat-tailed grackle,blackbirds,passeriformes,icteridae,quiscalus major,blackbirds,,0
+great-tailed grackle,blackbirds,passeriformes,icteridae,quiscalus mexicanus,blackbirds,,0
+evening grosbeak,grosbeaks,passeriformes,fringillidae,coccothraustes vespertinus,finches,,0
+pine grosbeak,finches,passeriformes,fringillidae,pinicola enucleator,finches,,0
+gray-crowned rosy-finch,finches,passeriformes,fringillidae,leucosticte tephrocotis,finches,,0
+black rosy-finch,finches,passeriformes,fringillidae,leucosticte atrata,finches,,0
+brown-capped rosy-finch,finches,passeriformes,fringillidae,leucosticte australis,finches,,0
+house finch,finches,passeriformes,fringillidae,haemorhous mexicanus,finches,,0
+purple finch,finches,passeriformes,fringillidae,haemorhous purpureus,finches,,0
+cassin's finch,finches,passeriformes,fringillidae,haemorhous cassinii,finches,,0
+common redpoll,finches,passeriformes,fringillidae,acanthis flammea,finches,,0
+hoary redpoll,finches,passeriformes,fringillidae,acanthis hornemanni,finches,,0
+red crossbill,finches,passeriformes,fringillidae,loxia curvirostra,finches,,0
+cassia crossbill,finches,passeriformes,fringillidae,loxia sinesciuris,finches,,0
+white-winged crossbill,finches,passeriformes,fringillidae,loxia leucoptera,finches,,0
+pine siskin,finches,passeriformes,fringillidae,spinus pinus,finches,,0
+lesser goldfinch,finches,passeriformes,fringillidae,spinus psaltria,finches,,0
+lawrence's goldfinch,finches,passeriformes,fringillidae,spinus lawrencei,finches,,0
+american goldfinch,finches,passeriformes,fringillidae,spinus tristis,finches,,0
+house sparrow,old world sparrows,passeriformes,passeridae,passer domesticus,oddballs,,0
+eurasian tree sparrow,old world sparrows,passeriformes,passeridae,passer montanus,oddballs,,0

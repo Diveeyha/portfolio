@@ -1,0 +1,565 @@
+alder flycatcher
+aleutian tern
+american avocet
+american bittern
+american black duck
+american coot
+american crow
+american dipper
+american golden-plover
+american goldfinch
+american goshawk
+american kestrel
+american pipit
+american redstart
+american robin
+american three-toed woodpecker
+american tree sparrow
+american white pelican
+american wigeon
+amur stonechat
+ancient murrelet
+anna's hummingbird
+arctic loon
+arctic tern
+arctic warbler
+ash-throated flycatcher
+asian brown flycatcher
+asian rosy-finch
+baikal teal
+baillon's crake
+baird's sandpiper
+bald eagle
+band-tailed pigeon
+bank swallow
+bar-tailed godwit
+barn swallow
+barnacle goose
+barred owl
+barrow's goldeneye
+bay-breasted warbler
+belted kingfisher
+black guillemot
+black kite
+black oystercatcher
+black phoebe
+black scoter
+black swift
+black tern
+black turnstone
+black-and-white warbler
+black-backed woodpecker
+black-bellied plover
+black-billed magpie
+black-capped chickadee
+black-crowned night heron
+black-footed albatross
+black-headed grosbeak
+black-headed gull
+black-legged kittiwake
+black-tailed godwit
+black-tailed gull
+black-throated blue warbler
+black-throated gray warbler
+black-throated green warbler
+black-winged stilt
+blackburnian warbler
+blackpoll warbler
+blue grosbeak
+blue-headed vireo
+blue-winged teal
+bluethroat
+blyth's reed warbler
+bobolink
+bohemian waxwing
+bonaparte's gull
+boreal chickadee
+boreal owl
+brambling
+brandt's cormorant
+brant
+brewer's blackbird
+brewer's sparrow
+bristle-thighed curlew
+broad-billed sandpiper
+brown booby
+brown creeper
+brown pelican
+brown shrike
+brown thrasher
+brown-headed cowbird
+buff-breasted sandpiper
+bufflehead
+buller's shearwater
+bullock's oriole
+cackling goose
+california gull
+calliope hummingbird
+canada goose
+canada jay
+canada warbler
+canvasback
+cape may warbler
+caspian tern
+cassin's auklet
+cassin's finch
+cassin's vireo
+cedar waxwing
+cerulean warbler
+chestnut-backed chickadee
+chestnut-collared longspur
+chestnut-sided warbler
+chimney swift
+chinese egret
+chinese pond-heron
+chinese sparrowhawk
+chipping sparrow
+cinnamon teal
+citrine wagtail
+clark's grebe
+clark's nutcracker
+clay-colored sparrow
+cliff swallow
+common chiffchaff
+common crane
+common cuckoo
+common eider
+common goldeneye
+common grackle
+common greenshank
+common gull
+common loon
+common merganser
+common murre
+common nighthawk
+common pochard
+common raven
+common redpoll
+common redstart
+common ringed plover
+common rosefinch
+common sandpiper
+common snipe
+common swift
+common tern
+common yellowthroat
+cook's petrel
+cooper's hawk
+costa's hummingbird
+crested auklet
+curlew sandpiper
+dark-eyed junco
+dark-sided flycatcher
+dickcissel
+double-crested cormorant
+dovekie
+downy woodpecker
+dunlin
+dusky flycatcher
+dusky thrush
+dusky warbler
+eared grebe
+eastern kingbird
+eastern phoebe
+eastern spot-billed duck
+eastern whip-poor-will
+eastern wood-pewee
+eastern yellow wagtail
+emperor goose
+eskimo curlew
+eurasian bullfinch
+eurasian collared-dove
+
+eurasian coot
+eurasian dotterel
+eurasian goshawk
+eurasian hobby
+eurasian hoopoe
+eurasian kestrel
+eurasian moorhen
+eurasian oystercatcher
+eurasian siskin
+eurasian skylark
+eurasian sparrowhawk
+eurasian wigeon
+eurasian wryneck
+european golden-plover
+european starling
+
+evening grosbeak
+eyebrowed thrush
+falcated duck
+far eastern curlew
+fieldfare
+flammulated owl
+flesh-footed shearwater
+fork-tailed storm-petrel
+fox sparrow
+franklin's gull
+gadwall
+garganey
+glaucous gull
+glaucous-winged gull
+golden eagle
+golden-crowned kinglet
+golden-crowned sparrow
+gray bunting
+gray catbird
+gray heron
+gray nightjar
+gray wagtail
+gray-cheeked thrush
+gray-crowned rosy-finch
+gray-headed chickadee
+gray-streaked flycatcher
+gray-tailed tattler
+great bittern
+great black-backed gull
+great blue heron
+great crested flycatcher
+great egret
+great gray owl
+great horned owl
+great knot
+great shearwater
+great spotted woodpecker
+great tit
+greater scaup
+greater white-fronted goose
+greater yellowlegs
+green heron
+green sandpiper
+green-winged teal
+gyrfalcon
+hairy woodpecker
+hammond's flycatcher
+harlequin duck
+harris's sparrow
+hawfinch
+heermann's gull
+hermit thrush
+hermit warbler
+herring gull
+hoary redpoll
+hooded crane
+hooded merganser
+hooded oriole
+horned grebe
+horned lark
+horned puffin
+house finch
+house sparrow
+
+hudsonian godwit
+iceland gull
+icterine warbler
+indigo bunting
+ivory gull
+jack snipe
+kamchatka leaf warbler
+kentish plover
+kentucky warbler
+killdeer
+king eider
+kittlitz's murrelet
+lanceolated warbler
+lapland longspur
+lark sparrow
+laughing gull
+laysan albatross
+lazuli bunting
+leach's storm-petrel
+least auklet
+least flycatcher
+least sandpiper
+least tern
+leconte's sparrow
+lesser black-backed gull
+lesser nighthawk
+lesser scaup
+lesser white-fronted goose
+lesser whitethroat
+lesser yellowlegs
+lewis's woodpecker
+lincoln's sparrow
+little bunting
+little curlew
+little egret
+little gull
+little ringed plover
+little stint
+long-billed curlew
+long-billed dowitcher
+long-billed murrelet
+long-eared owl
+long-legged buzzard
+long-tailed duck
+long-tailed jaeger
+long-toed stint
+lucy's warbler
+macgillivray's warbler
+magnificent frigatebird
+magnolia warbler
+mallard
+manx shearwater
+marbled godwit
+marbled murrelet
+marsh sandpiper
+marsh wren
+mckay's bunting
+medium egret
+merlin
+middendorff's grasshopper warbler
+mottled petrel
+mountain bluebird
+mountain chickadee
+mourning dove
+mourning warbler
+mugimaki flycatcher
+murphy's petrel
+narcissus flycatcher
+nashville warbler
+naumann's thrush
+nazca booby
+northern boobook
+northern flicker
+northern fulmar
+northern gannet
+northern harrier
+northern hawk owl
+northern lapwing
+northern mockingbird
+northern parula
+northern pintail
+northern pygmy-owl
+northern rough-winged swallow
+northern saw-whet owl
+northern shoveler
+northern shrike
+northern waterthrush
+northern wheatear
+olive-backed pipit
+olive-sided flycatcher
+orange-crowned warbler
+orchard oriole
+oriental cuckoo
+oriental greenfinch
+oriental pratincole
+oriental scops-owl
+oriental turtle-dove
+osprey
+ovenbird
+pacific golden-plover
+pacific loon
+pacific swift
+pacific wren
+pallas's bunting
+pallas's grasshopper warbler
+pallas's gull
+pallas's leaf warbler
+pallas's rosefinch
+palm warbler
+parakeet auklet
+parasitic jaeger
+pechora pipit
+pectoral sandpiper
+pelagic cormorant
+peregrine falcon
+philadelphia vireo
+pied wheatear
+pied-billed grebe
+pigeon guillemot
+pileated woodpecker
+pin-tailed snipe
+pine bunting
+pine grosbeak
+pine siskin
+pink-footed shearwater
+pomarine jaeger
+prairie warbler
+providence petrel
+purple finch
+purple martin
+purple sandpiper
+red crossbill
+red knot
+red phalarope
+red-backed shrike
+red-breasted merganser
+red-breasted nuthatch
+red-breasted sapsucker
+red-eyed vireo
+red-faced cormorant
+red-flanked bluetail
+red-footed booby
+red-legged kittiwake
+red-necked grebe
+red-necked phalarope
+red-necked stint
+red-tailed hawk
+red-throated loon
+red-throated pipit
+red-winged blackbird
+redhead
+redwing
+reed bunting
+rhinoceros auklet
+ring-billed gull
+ring-necked duck
+river warbler
+rock ptarmigan
+rock sandpiper
+rock wren
+rose-breasted grosbeak
+ross's goose
+ross's gull
+rough-legged hawk
+ruby-crowned kinglet
+ruby-throated hummingbird
+ruddy duck
+ruddy turnstone
+ruff
+ruffed grouse
+rufous hummingbird
+rufous-tailed robin
+rufous-tailed rock-thrush
+rustic bunting
+rusty blackbird
+sabine's gull
+salvin's albatross
+sanderling
+sandhill crane
+sandwich tern
+savannah sparrow
+say's phoebe
+scarlet tanager
+scissor-tailed flycatcher
+sedge warbler
+semipalmated plover
+semipalmated sandpiper
+sharp-shinned hawk
+sharp-tailed grouse
+sharp-tailed sandpiper
+short-billed dowitcher
+short-billed gull
+short-eared owl
+short-tailed albatross
+short-tailed shearwater
+siberian accentor
+siberian blue robin
+siberian house-martin
+siberian rubythroat
+siberian sand-plover
+slaty-backed gull
+smew
+smith's longspur
+snow bunting
+snow goose
+snowy egret
+snowy owl
+snowy plover
+solitary sandpiper
+solitary snipe
+song sparrow
+song thrush
+sooty grouse
+sooty shearwater
+sooty tern
+sora
+south polar skua
+spectacled eider
+spoon-billed sandpiper
+spotted flycatcher
+spotted redshank
+spotted sandpiper
+spotted towhee
+spruce grouse
+stejneger's scoter
+steller's eider
+steller's jay
+steller's sea-eagle
+stilt sandpiper
+surf scoter
+surfbird
+swainson's hawk
+swainson's thrush
+swamp sparrow
+swinhoe's storm-petrel
+taiga bean-goose
+taiga flycatcher
+temminck's stint
+tennessee warbler
+terek sandpiper
+thick-billed murre
+thick-billed warbler
+townsend's solitaire
+townsend's warbler
+tree pipit
+tree swallow
+tricolored heron
+tropical kingbird
+trumpeter swan
+tufted duck
+tufted puffin
+tundra bean-goose
+tundra swan
+turkey vulture
+upland sandpiper
+varied thrush
+vaux's swift
+veery
+vesper sparrow
+violet-green swallow
+virginia rail
+wandering tattler
+warbling vireo
+wedge-tailed shearwater
+western flycatcher
+western grebe
+western gull
+western kingbird
+western meadowlark
+western sandpiper
+western screech-owl
+western tanager
+western wood-pewee
+whimbrel
+whiskered auklet
+white wagtail
+white-crowned sparrow
+white-faced ibis
+white-rumped sandpiper
+white-tailed eagle
+white-tailed ptarmigan
+white-throated needletail
+white-throated sparrow
+white-winged crossbill
+white-winged dove
+white-winged scoter
+white-winged tern
+whooper swan
+willet
+willow flycatcher
+willow ptarmigan
+willow warbler
+wilson's phalarope
+wilson's snipe
+wilson's warbler
+wood duck
+wood sandpiper
+wood thrush
+wood warbler
+yellow bittern
+yellow rail
+yellow warbler
+yellow-bellied flycatcher
+yellow-bellied sapsucker
+yellow-billed cuckoo
+yellow-billed loon
+yellow-breasted bunting
+yellow-browed bunting
+yellow-browed warbler
+yellow-headed blackbird
+yellow-rumped warbler
+yellow-throated bunting
+yellow-throated warbler
