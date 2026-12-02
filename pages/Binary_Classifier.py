@@ -58,8 +58,7 @@ def model_results(df, class_names, model, metrics, container):
             st.pyplot(plt.gcf())
 
 
-def main():
-    st.sidebar.title("Binary Classification")
+def main():   
     st.sidebar.divider()
     st.sidebar.radio("label", ["Default", "Custom"], label_visibility='collapsed', horizontal=True, key="custom")
     st.sidebar.divider()
