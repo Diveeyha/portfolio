@@ -1,7 +1,13 @@
 import streamlit as st
 
-st.page_link("Home.py", label="Home", icon="🏠")
-st.page_link("pages/base.py", label="Bird ID", icon="1️⃣")
+pages = [
+    st.Page("home.py", title="Dashboard Home", icon="🏠", default=True),
+    st.Page("pages/1_data_upload.py", title="Upload Data", icon="📁"),
+    st.Page("pages/2_model_results.py", title="View Results", icon="📊"),
+]
+
+pg = st.navigation(pages)
+pg.run()
 
 st.set_page_config(
     page_title="My Streamlit App",
