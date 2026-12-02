@@ -140,7 +140,6 @@ def state_dropdown_options():
 
 def main():
     st.title("USA Bird Quiz")
-    st.sidebar.title("Bird ID")
     initialize_session_state()
 
     st.sidebar.header("Quiz Options")
