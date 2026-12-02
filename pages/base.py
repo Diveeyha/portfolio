@@ -4,8 +4,6 @@ from birds.database import (load_csv, get_birds_by_group, get_birds_by_taxonomic
 from birds.audio import get_audio
 from birds.image import get_image
 from birds.utils import clean_bird_name
-import json
-import streamlit.components.v1 as components
 
 
 def initialize_session_state():
@@ -131,12 +129,12 @@ def state_dropdown_options():
     return state_options
 
 
-def habitat_dropdown_options():
-    habitat_options = ["All", "Forest", "Savanna", "Shrubland", "Grassland",
-                       "Wetland", "Rivers", "Ponds", "Lakes", "Rocky Cliffs",
-                       "Desert", "Estuaries", "Urban Areas",
-                       "Farmland", "Beaches", "Coastal Ocean", "Pelagic Ocean"]
-    return sorted(habitat_options)
+# def habitat_dropdown_options():
+#     habitat_options = ["All", "Forest", "Savanna", "Shrubland", "Grassland",
+#                        "Wetland", "Rivers", "Ponds", "Lakes", "Rocky Cliffs",
+#                        "Desert", "Estuaries", "Urban Areas",
+#                        "Farmland", "Beaches", "Coastal Ocean", "Pelagic Ocean"]
+#     return sorted(habitat_options)
 # = json.load('habitat_info.csv'
 
 
@@ -150,8 +148,8 @@ def main():
     st.sidebar.divider()
     st.sidebar.selectbox("Filter by State:", state_dropdown_options(), key="filter_state")
     st.sidebar.divider()
-    st.sidebar.selectbox("Filter by Habitat:", habitat_dropdown_options(), key="filter_habitat")
-    st.sidebar.divider()
+    # st.sidebar.selectbox("Filter by Habitat:", habitat_dropdown_options(), key="filter_habitat")
+    # st.sidebar.divider()
     st.sidebar.radio("Filter by Selection: ", ["All", "Group", "Order", "Family", "Species"], horizontal=True,
                      key="filter_select")
 
@@ -173,14 +171,6 @@ def main():
     if st.session_state.quiz_radio == "Image & Audio":
         adj1, adj2, adj3 = st.columns([1, 4, 1])
         with adj2:
-            # embed streamlit docs in a streamlit app
-
-            #st.components.v1.iframe(image_url, width=720, height=600)
-            #container = st.container()
-            temp = st.markdown(
-                f'<iframe src={image_url} width="480px" height="480px" style="position:absolute; top:200px; left:0; overflow:hidden; margin-top:-300px;"></iframe>',
-                unsafe_allow_html=True)
-            #st.components.v1.iframe(image_url, use_column_width="always")
             st.image(image_url, use_column_width="always")
             expander = st.expander("Expand to show image caption")
             expander.caption(caption_url)
@@ -228,7 +218,7 @@ def main():
                 st.write(f"[{st.session_state.previous_answer}](https://www.allaboutbirds.org/guide/{formatted_name})"
                          f":green[ is correct!] 🎉")
             else:
-                st.write(f":red[Incorrect, it's an [{st.session_state.previous_answer}]"
+                st.write(f":red[Incorrect, it's a [{st.session_state.previous_answer}]"
                          f"(https://www.allaboutbirds.org/guide/{formatted_name}).]")
     with print_col2:
         if st.session_state.question_counter > 0:
@@ -266,31 +256,16 @@ if __name__ == "__main__":
                 }
                 .block-container {
                     padding-top: 1.3rem;
-                    padding-bottom: 0rem;
+                    padding-bottom: 5rem;
                 }
                 hr:first-child {
                     margin-top: -0.1px;
                 }
-                
-                
-                .stMarkdownContainer p {
-                    text-align: center
-                }
-                .stIFrame {
-                    width: 100%;
-                    height: 100%;
-                }
-                img {
-                    width: 100%;
-                    height: 100%;
-                }
                 </style>""", unsafe_allow_html=True)
-    # hide_streamlit_style = """
-    #             <style>
-    #             #MainMenu {visibility: hidden;}
-    #             footer {visibility: hidden;}
-    #             header {visibility: hidden;}
-    #             </style>
-    #             """
-    # st.markdown(hide_streamlit_style, unsafe_allow_html=True)
+    hide_streamlit_style = """ <style>
+              #MainMenu {visibility: hidden;}
+              header {visibility: hidden;}
+              footer {visibility: hidden;}
+              </style>"""
+    st.markdown(hide_streamlit_style, unsafe_allow_html=True) 
     main()
