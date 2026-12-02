@@ -37,6 +37,7 @@ def convert_df(input_df):
 
 def main():
     st.title("Butterflies of")
+    st.sidebar.title("Butterfly ID")
     st.subheader("Coastal Virginia 🦋")
     st.markdown("#")
 # f'<p style="color:Gray; font-size: 0.75em;">{image_link + fig_caption}</p>'
