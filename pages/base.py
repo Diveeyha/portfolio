@@ -141,7 +141,7 @@ def state_dropdown_options():
 def main():
     st.title("USA Bird Quiz")
     initialize_session_state()
-
+    expander = st.expander("See explanation")
     st.sidebar.header("Quiz Options")
     st.sidebar.divider()
     st.sidebar.radio("Quiz", ["Audio Only", "Image & Audio"], horizontal=True, key="quiz_radio", label_visibility="collapsed")
