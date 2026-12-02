@@ -1,5 +1,8 @@
 import streamlit as st
 
+st.page_link("Home.py", label="Home", icon="🏠")
+st.page_link("pages/base.py", label="Bird ID", icon="1️⃣")
+
 st.set_page_config(
     page_title="My Streamlit App",
     page_icon="🎈",
