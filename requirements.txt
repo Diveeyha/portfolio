@@ -1,6 +1,1 @@
-matplotlib
-scikit-learn
-scikit-image
-PyQt5
-soundfile
-moviepy
+
