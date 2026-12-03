@@ -9,8 +9,5 @@ pg = st.navigation({
     "Admin": [binary_classifier],
 })
 
-# Optional: Elements placed here appear on EVERY page
-st.sidebar.text("Shared Sidebar Element")
-
 # Run the selected page
 pg.run()
