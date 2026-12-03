@@ -1,11 +1,16 @@
 import streamlit as st
 
-page = st.navigation(
-    [
-    st.Page("pages/Home.py", title="Dashboard Home", icon="🏠", default=True),
-    st.Page("pages/base.py", title="Bird ID", icon="📁"),
-    st.Page("pages/Binary_Classifier.py", title="Binary Classifier", icon="📊"),
-]
+home_page = st.Page("pages/Home.py", title="Dashboard Home", icon="🏠", default=True)
+bird_ID = st.Page("pages/base.py", title="Bird ID", icon="📁")
+binary_classifier = st.Page("pages/Binary_Classifier.py", title="Binary Classifier", icon="📊")
 
-pg = st.navigation(pages)
+pg = st.navigation({
+    "Main": [home_page, bird_ID],
+    "Admin": [binary_classifier],
+})
+
+# Optional: Elements placed here appear on EVERY page
+st.sidebar.text("Shared Sidebar Element")
+
+# Run the selected page
 pg.run()
