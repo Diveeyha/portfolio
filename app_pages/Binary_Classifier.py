@@ -58,7 +58,6 @@ def model_results(df, class_names, model, metrics, container):
 
 
 def main():
-    st.sidebar.title("Binary Classification")
     st.sidebar.divider()
     st.sidebar.radio("label", ["Default", "Custom"], label_visibility='collapsed', horizontal=True, key="custom")
     st.sidebar.divider()
