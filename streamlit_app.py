@@ -8,5 +8,8 @@ pg = st.navigation({
     "Main": [home_page, bird_ID, binary_classifier],
 })
 
-# Run the selected page
 pg.run()
+
+with st.sidebar:
+    st.divider()
+    st.write("Global Settings / Page Options")
