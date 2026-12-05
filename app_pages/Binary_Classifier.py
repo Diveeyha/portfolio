@@ -91,7 +91,7 @@ def main():
     else:
         container.title("Are the mushrooms edible or poisonous? 🍄")
         container.markdown('#')
-        df = load_data("mushrooms.csv')
+        df = load_data('mushrooms.csv')
         class_names = ['edible', 'poisonous']
         dataset_holder = st.empty()
         with dataset_holder.expander("Data Set"):
