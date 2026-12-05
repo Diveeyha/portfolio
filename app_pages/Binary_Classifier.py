@@ -155,7 +155,13 @@ def main():
 
 if __name__ == '__main__':
     st.set_page_config(page_icon='🍄', initial_sidebar_state='expanded')
-    st.markdown("""<style>
+      st.markdown(
+      """
+        <style>
+                /* Hide default Streamlit elements */
+                #MainMenu {visibility: hidden;}
+                header {visibility: hidden;}
+                footer {visibility: hidden;}
                 body {text-align: center}
                 p {text-align: center} 
                 button {float: center} 
@@ -193,11 +199,27 @@ if __name__ == '__main__':
                     width: fit-content;
                     margin: auto;
                 }
-                </style>""", unsafe_allow_html=True)
-    hide_streamlit_style = """ <style>
-              MainMenu {visibility: hidden;}
-              header {visibility: hidden;}
-              footer {visibility: hidden;}
-              </style>"""
-    st.markdown(hide_streamlit_style, unsafe_allow_html=True)
-    main()
+
+            /* Custom Copyright Footer */
+            .custom-footer {
+                position: fixed;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                background-color: var(--background-color);
+                color: gray;
+                text-align: center;
+                padding: 10px 0;
+                font-size: 14px;
+                z-index: 999;
+            }
+        </style>
+
+        <div class="custom-footer">
+            © 2026-2027 Michelle Gianvecchio | Built with Streamlit
+        </div>
+    """,
+      unsafe_allow_html=True,
+  )
+
+  main()
