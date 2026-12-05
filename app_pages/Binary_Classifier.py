@@ -146,11 +146,11 @@ def main():
         metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
         st.sidebar.divider()
 
-        if st.sidebar.button("Classify", key="classify_RF"):
-            container.subheader("Random Forest")
-            container.divider()
-            model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
-            model_results(df, model, metrics, container)
+       # if st.sidebar.button("Classify", key="classify_RF"):
+       #     container.subheader("Random Forest")
+       #     container.divider()
+       #     model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
+       #     model_results(df, model, metrics, container)
 
 
 if __name__ == '__main__':
