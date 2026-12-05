@@ -5,9 +5,7 @@ home_page = st.Page("app_pages/Home.py", title="Home", icon="🏠", default=True
 binary_classifier = st.Page("app_pages/Binary_Classifier.py", title="Binary Classifier", icon="📊")
 
 pg = st.navigation({
-    "Main": [home_page, 
-             #bird_ID, 
-             binary_classifier],
+    "Main": [home_page, binary_classifier],
 })
 
 pg.run()
