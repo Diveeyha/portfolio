@@ -11,7 +11,3 @@ pg = st.navigation({
 })
 
 pg.run()
-
-with st.sidebar:
-    st.divider()
-    st.write("Global Settings / Page Options")
