@@ -261,7 +261,32 @@ if __name__ == "__main__":
                 hr:first-child {
                     margin-top: -0.1px;
                 }
-                </style>""", unsafe_allow_html=True)
+                /* Custom Copyright Footer */
+                .custom-footer {
+                position: fixed;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                background-color: var(--background-color);
+                color: gray;
+                text-align: center;
+                padding: 10px 0;
+                font-size: 14px;
+                z-index: 999;
+                }
+                
+                /* Adds padding to the bottom of the main page so content isn't covered by the fixed footer */
+                .block-container {
+                  padding-bottom: 60px;
+                }
+
+                <div class="custom-footer">
+                    © 2026-2027 Michelle Gianvecchio | Built with Streamlit
+                </div>
+            </style>""", 
+            unsafe_allow_html=True)
+
+)
     hide_streamlit_style = """ <style>
               #MainMenu {visibility: hidden;}
               header {visibility: hidden;}
