@@ -65,93 +65,93 @@ def main():
         st.radio("label", ["Default", "Custom"], label_visibility='collapsed', horizontal=True, key="custom")
         st.divider()
 
-    container = st.container()
+        container = st.container()
 
-    if st.session_state.custom == "Custom":
-        custom_holder = st.empty()
-        with custom_holder.container():
-            st.title("Upload Custom Binary Dataset")
-            st.markdown('#')
-            st.markdown('#')
-            col1, col2 = st.columns(2)
-            class_name1 = col1.text_input('Classification 1')
-            class_name2 = col2.text_input('Classification 2')
-            class_names = [class_name1, class_name2]
-            st.markdown('#')
-            st.markdown('#')
+        if st.session_state.custom == "Custom":
+            custom_holder = st.empty()
+            with custom_holder.container():
+                st.title("Upload Custom Binary Dataset")
+                st.markdown('#')
+                st.markdown('#')
+                col1, col2 = st.columns(2)
+                class_name1 = col1.text_input('Classification 1')
+                class_name2 = col2.text_input('Classification 2')
+                class_names = [class_name1, class_name2]
+                st.markdown('#')
+                st.markdown('#')
 
-            data = st.file_uploader("Choose a file")
+                data = st.file_uploader("Choose a file")
             
-        if data is not None and class_name1 != "" and class_name2 != "":
-            custom_holder.empty()
-            container.title(f"{class_name1} or {class_name2}?")
+            if data is not None and class_name1 != "" and class_name2 != "":
+                custom_holder.empty()
+                container.title(f"{class_name1} or {class_name2}?")
+                container.markdown('#')
+                dataset_holder = st.empty()
+                with dataset_holder.expander("Data Set"):
+                    df = load_data(data)
+                    st.subheader(f"{class_name1} or {class_name2} Data Set")
+                    st.write(df)
+        else:
+            container.title("Are the mushrooms edible or poisonous? 🍄")
             container.markdown('#')
+            df = load_data(userDir + '/mushrooms.csv')
+            class_names = ['edible', 'poisonous']
             dataset_holder = st.empty()
             with dataset_holder.expander("Data Set"):
-                df = load_data(data)
-                st.subheader(f"{class_name1} or {class_name2} Data Set")
+                st.subheader("Mushroom Data Set (Classification)")
                 st.write(df)
-    else:
-        container.title("Are the mushrooms edible or poisonous? 🍄")
-        container.markdown('#')
-        df = load_data(userDir + '/mushrooms.csv')
-        class_names = ['edible', 'poisonous']
-        dataset_holder = st.empty()
-        with dataset_holder.expander("Data Set"):
-            st.subheader("Mushroom Data Set (Classification)")
-            st.write(df)
 
-    classifier = st.selectbox("Select Model", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
-    st.divider()
-
-    if classifier == "Support Vector Machine (SVM)":
-        C = st.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
+        classifier = st.selectbox("Select Model", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
         st.divider()
 
-        kernel = st.radio("Kernel", ("rbf", "linear"), horizontal=True, key="kernel")
-        st.divider()
-        gamma = st.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
-        st.divider()
-        metrics = st.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
-        st.divider()
+        if classifier == "Support Vector Machine (SVM)":
+            C = st.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
+            st.divider()
 
-        if st.button("Classify", key="classify"):
-            container.subheader("Support Vector Machine (SVM) Results")
-            container.divider()
-            model = SVC(C=C, kernel=kernel, gamma=gamma)
-            model_results(df, class_names, model, metrics, container)
+            kernel = st.radio("Kernel", ("rbf", "linear"), horizontal=True, key="kernel")
+            st.divider()
+            gamma = st.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
+            st.divider()
+            metrics = st.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
+            st.divider()
 
-    # Repeat above but with Logistic Regression
-    if classifier == "Logistic Regression":
-        C = st.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C_LR')
-        st.divider()
-        max_iter = st.slider("Maximum number of iterations", 100, 500, key="max_iter")
-        st.divider()
-        metrics = st.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
-        st.divider()
+            if st.button("Classify", key="classify"):
+                container.subheader("Support Vector Machine (SVM) Results")
+                container.divider()
+                model = SVC(C=C, kernel=kernel, gamma=gamma)
+                model_results(df, class_names, model, metrics, container)
 
-        if st.button("Classify", key="classify_LR"):
-            container.subheader("Logistic Regression Results")
-            container.divider()
-            model = LogisticRegression(C=C, max_iter=max_iter)
-            model_results(df, model, metrics, container)
+        # Repeat above but with Logistic Regression
+        if classifier == "Logistic Regression":
+            C = st.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C_LR')
+            st.divider()
+            max_iter = st.slider("Maximum number of iterations", 100, 500, key="max_iter")
+            st.divider()
+            metrics = st.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
+            st.divider()
 
-    # Repeat above but with Random Forest
-    if classifier == "Random Forest":
-        n_estimators = st.number_input("The number of trees in the forest", 100, 5000, step=10, key='n_estimators')
-        st.divider()
-        max_depth = st.number_input("The maximum depth of the tree", 1, 20, step=1, key='max_depth')
-        st.divider()
-        bootstrap = st.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
-        st.divider()
-        metrics = st.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
-        st.divider()
+            if st.button("Classify", key="classify_LR"):
+                container.subheader("Logistic Regression Results")
+                container.divider()
+                model = LogisticRegression(C=C, max_iter=max_iter)
+                model_results(df, model, metrics, container)
 
-        if st.button("Classify", key="classify_RF"):
-            container.subheader("Random Forest")
-            container.divider()
-            model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
-            model_results(df, model, metrics, container)
+        # Repeat above but with Random Forest
+        if classifier == "Random Forest":
+            n_estimators = st.number_input("The number of trees in the forest", 100, 5000, step=10, key='n_estimators')
+            st.divider()
+            max_depth = st.number_input("The maximum depth of the tree", 1, 20, step=1, key='max_depth')
+            st.divider()
+            bootstrap = st.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
+            st.divider()
+            metrics = st.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
+            st.divider()
+
+            if st.button("Classify", key="classify_RF"):
+                container.subheader("Random Forest")
+                container.divider()
+                model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
+                model_results(df, model, metrics, container)
 
 
 if __name__ == '__main__':
