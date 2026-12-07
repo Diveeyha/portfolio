@@ -21,6 +21,14 @@ def load_data(df):
         data[col] = label.fit_transform(data[col])
     return data
 
+def multi_select():
+    options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
+    metrics = st.sidebar.multiselect("What metrics to plot?", options, key='metric')
+    if not metrics:
+        st.info("Selection list is empty.")
+    elif len(metrics) == len(options):
+        st.success("All options are selected.")
+        
 
 @st.cache_data(persist=True)
 def split(df):
