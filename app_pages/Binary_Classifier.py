@@ -21,6 +21,7 @@ def load_data(df):
         data[col] = label.fit_transform(data[col])
     return data
 
+
 def multi_select():
     options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
     metrics = st.sidebar.multiselect("What metrics to plot?", options, key='metric')
@@ -118,7 +119,8 @@ def main():
         st.sidebar.divider()
         gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
         st.sidebar.divider()
-        metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
+        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
+        def multi_select()
         st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify"):
@@ -133,7 +135,8 @@ def main():
         st.sidebar.divider()
         max_iter = st.sidebar.slider("Maximum number of iterations", 100, 500, key="max_iter")
         st.sidebar.divider()
-        metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
+        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
+        def multi_select()
         st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify_LR"):
@@ -150,7 +153,8 @@ def main():
         st.sidebar.divider()
         bootstrap = st.sidebar.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
         st.sidebar.divider()
-        metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
+        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
+        def multi_select()
         st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify_RF"):
