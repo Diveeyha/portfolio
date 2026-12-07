@@ -92,7 +92,9 @@ def state_dropdown_options():
 
 @st.cache_data
 def load_eBird_hotspots(state):
-    with open(f'portfolio/app_pages/resources/{state}_hotspots.json', encoding="utf-8") as f:
+    file_name = f'portfolio/app_pages/resources/{state}_hotspots.json'
+    file_dir = get_filename(file_name)
+    with open(file_dir, encoding="utf-8") as f:
         eBird_hotspots = json.load(f)
     return eBird_hotspots
 
