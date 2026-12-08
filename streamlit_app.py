@@ -9,5 +9,5 @@ pages = {
 }
 
 pg = st.navigation(pages, position="top")
-st.sidebar.divider()
+
 pg.run()
