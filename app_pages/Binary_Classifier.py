@@ -63,7 +63,7 @@ def classifier_selection(df, class_names, classifier, container):
             container.subheader("Logistic Regression Results")
             container.divider()
             model = LogisticRegression(C=C, max_iter=max_iter)
-            model_results(df, model, metrics, container)
+            model_results(df, class_names, model, metrics, container)
 
     # Repeat above but with Random Forest
     if classifier == "Random Forest":
@@ -81,7 +81,7 @@ def classifier_selection(df, class_names, classifier, container):
             container.subheader("Random Forest")
             container.divider()
             model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
-            model_results(df, model, metrics, container)
+            model_results(df, class_names, model, metrics, container)
 
 
 def multi_select():
