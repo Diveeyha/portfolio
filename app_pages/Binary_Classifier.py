@@ -37,6 +37,7 @@ def split(df):
 
 def classifier_selection(classifier):
     if classifier == "Support Vector Machine (SVM)":
+        st.sidebar.divider()
         C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
         st.sidebar.divider()
 
@@ -44,7 +45,6 @@ def classifier_selection(classifier):
         st.sidebar.divider()
         gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
         st.sidebar.divider()
-        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
         multi_select()
         st.sidebar.divider()
 
@@ -56,11 +56,11 @@ def classifier_selection(classifier):
 
     # Repeat above but with Logistic Regression
     if classifier == "Logistic Regression":
+        st.sidebar.divider()
         C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C_LR')
         st.sidebar.divider()
         max_iter = st.sidebar.slider("Maximum number of iterations", 100, 500, key="max_iter")
         st.sidebar.divider()
-        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
         multi_select()
         st.sidebar.divider()
 
@@ -72,13 +72,13 @@ def classifier_selection(classifier):
 
     # Repeat above but with Random Forest
     if classifier == "Random Forest":
+        st.sidebar.divider()
         n_estimators = st.sidebar.number_input("The number of trees in the forest", 100, 5000, step=10, key='n_estimators')
         st.sidebar.divider()
         max_depth = st.sidebar.number_input("The maximum depth of the tree", 1, 20, step=1, key='max_depth')
         st.sidebar.divider()
         bootstrap = st.sidebar.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
         st.sidebar.divider()
-        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
         multi_select()
         st.sidebar.divider()
 
