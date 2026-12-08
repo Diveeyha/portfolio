@@ -152,7 +152,7 @@ def main():
 
 # Run main
 if __name__ == "__main__":
-  st.set_page_config(page_icon="💨",initial_sidebar_state='collapsed')
+  st.set_page_config(page_icon="💨", initial_sidebar_state='collapsed', layout="centered")
 
   st.markdown(
       """
