@@ -22,11 +22,6 @@ def load_data(df):
     return data
 
 
-def multi_select():
-    options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
-    metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
-        
-
 @st.cache_data(persist=True)
 def split(df):
     y = df.type  # answer
@@ -35,7 +30,7 @@ def split(df):
     return x_train, x_test, y_train, y_test
 
 
-def classifier_selection(classifier, container):
+def classifier_selection(df, classifier, container):
     if classifier == "Support Vector Machine (SVM)":
         st.sidebar.divider()
         C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
@@ -87,6 +82,11 @@ def classifier_selection(classifier, container):
             container.divider()
             model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
             model_results(df, model, metrics, container)
+
+
+def multi_select():
+    options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
+    metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
 
 
 def model_results(df, class_names, model, metrics, container):
@@ -158,7 +158,7 @@ def main():
 
 
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
-    classifier_selection(classifier, container)
+    classifier_selection(df, classifier, container)
     st.sidebar.divider()
 
 
