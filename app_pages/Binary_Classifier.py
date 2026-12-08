@@ -30,7 +30,7 @@ def split(df):
     return x_train, x_test, y_train, y_test
 
 
-def classifier_selection(df, classifier, container):
+def classifier_selection(df, class_names, classifier, container):
     if classifier == "Support Vector Machine (SVM)":
         st.sidebar.divider()
         C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
@@ -158,7 +158,7 @@ def main():
 
 
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
-    classifier_selection(df, classifier, container)
+    classifier_selection(df, class_names, classifier, container)
     st.sidebar.divider()
 
 
