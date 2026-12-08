@@ -178,9 +178,7 @@ if __name__ == "__main__":
                 flex: 1 1 calc(25% - 1rem) !important;
                 min-width: calc(20% - 1rem) !important;
             }
-            [data-testid=stSidebarUserContent] {
-                margin-top: -75px;
-            }
+
             .block-container {
                 padding-top: 1.3rem;
                 padding-bottom: 5rem; /* Keeps content above the fixed footer */
