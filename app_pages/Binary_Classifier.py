@@ -211,19 +211,24 @@ if __name__ == '__main__':
                     margin: auto;
                 }
 
-            /* Custom Copyright Footer */
-            .custom-footer {
-                position: fixed;
-                left: 0;
-                bottom: 0;
-                width: 100%;
-                background-color: var(--background-color);
-                color: gray;
-                text-align: center;
-                padding: 10px 0;
-                font-size: 14px;
-                z-index: 999;
-            }
+                /* Hide the multiselect dropdown popover when it only shows "No results" */
+                [data-baseweb="popover"]:has(ul[role="listbox"] li:only-child[aria-disabled="true"]) {
+                    display: none !important;
+                }
+                
+                /* Custom Copyright Footer */
+                    .custom-footer {
+                    position: fixed;
+                    left: 0;
+                    bottom: 0;
+                    width: 100%;
+                    background-color: var(--background-color);
+                    color: gray;
+                    text-align: center;
+                    padding: 10px 0;
+                    font-size: 14px;
+                    z-index: 999;
+                }
         </style>
 
         <div class="custom-footer">
