@@ -197,9 +197,7 @@ if __name__ == '__main__':
                     padding-top: 1.3rem;
                     padding-bottom: 5rem;
                 }
-                hr:first-child {
-                    margin-top: -0.1px;
-                }
+
                 [data-testid="stMetricLabel"] {
                     justify-content: center;
                 }
