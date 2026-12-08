@@ -164,7 +164,10 @@ if __name__ == "__main__":
                 body {text-align: center}
                 p {text-align: center} 
                 button {float: center} 
-
+                
+                [data-testid=stHorizontalBlock]{
+                    gap: 0rem
+                }
                 [data-testid=stForm] [data-testid=stHorizontalBlock] 
                 [data-testid=stHorizontalBlock] [data-testid=column]
                 {
