@@ -176,6 +176,9 @@ if __name__ == '__main__':
                 p {text-align: center} 
                 button {float: center} 
 
+                [data-testid=stSidebarUserContent] {
+                    margin-top: -75px;
+                }
                 hr:first-child {
                     margin-top: -0.5rem;
                     margin-bottom: -0.5rem;
@@ -190,9 +193,7 @@ if __name__ == '__main__':
                     flex: 1 1 calc(25% - 1rem) !important;
                     min-width: calc(20% - 1rem) !important;
                 }
-                [data-testid=stSidebarUserContent] {
-                    margin-top: -75px;
-                }
+                
                 .block-container {
                     padding-top: 1.3rem;
                     padding-bottom: 5rem;
