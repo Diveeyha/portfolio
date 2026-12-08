@@ -1,10 +1,6 @@
 import streamlit as st
 
-st.set_page_config(
-    page_title="My Streamlit App",
-    page_icon="🎈",
-    layout="centered"
-)
+st.set_page_config(page_title="My Streamlit App",page_icon="🎈")
 
 st.title("🎈 My Streamlit App")
 st.write("Welcome to your starter page.")
