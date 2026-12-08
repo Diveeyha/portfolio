@@ -25,10 +25,6 @@ def load_data(df):
 def multi_select():
     options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
     metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
-    if not metrics:
-        st.sidebar.info("Selection list is empty.")
-    elif len(metrics) == len(options):
-        st.sidebar.success("All options are selected.")
         
 
 @st.cache_data(persist=True)
