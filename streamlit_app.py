@@ -8,6 +8,6 @@ pages = {
     "Main": [home_page, eBird_weather, binary_classifier]
 }
 
-pg = st.navigation(pages, position="sidebar")
+pg = st.navigation(pages, position="top")
 
 pg.run()
