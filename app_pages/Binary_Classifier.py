@@ -26,9 +26,9 @@ def multi_select():
     options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
     metrics = st.sidebar.multiselect("What metrics to plot?", options, key='metric')
     if not metrics:
-        st.info("Selection list is empty.")
+        st.sidebar.info("Selection list is empty.")
     elif len(metrics) == len(options):
-        st.success("All options are selected.")
+        st.sidebar.success("All options are selected.")
         
 
 @st.cache_data(persist=True)
@@ -37,6 +37,60 @@ def split(df):
     x = df.drop(columns=['type'])  # drop answer column
     x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.3, random_state=0)
     return x_train, x_test, y_train, y_test
+
+
+def classifier_selection(classifier):
+    if classifier == "Support Vector Machine (SVM)":
+        C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
+        st.sidebar.divider()
+
+        kernel = st.sidebar.radio("Kernel", ("rbf", "linear"), horizontal=True, key="kernel")
+        st.sidebar.divider()
+        gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
+        st.sidebar.divider()
+        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
+        multi_select()
+        st.sidebar.divider()
+
+        if st.sidebar.button("Classify", key="classify"):
+            container.subheader("Support Vector Machine (SVM) Results")
+            container.divider()
+            model = SVC(C=C, kernel=kernel, gamma=gamma)
+            model_results(df, class_names, model, metrics, container)
+
+    # Repeat above but with Logistic Regression
+    if classifier == "Logistic Regression":
+        C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C_LR')
+        st.sidebar.divider()
+        max_iter = st.sidebar.slider("Maximum number of iterations", 100, 500, key="max_iter")
+        st.sidebar.divider()
+        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
+        multi_select()
+        st.sidebar.divider()
+
+        if st.sidebar.button("Classify", key="classify_LR"):
+            container.subheader("Logistic Regression Results")
+            container.divider()
+            model = LogisticRegression(C=C, max_iter=max_iter)
+            model_results(df, model, metrics, container)
+
+    # Repeat above but with Random Forest
+    if classifier == "Random Forest":
+        n_estimators = st.sidebar.number_input("The number of trees in the forest", 100, 5000, step=10, key='n_estimators')
+        st.sidebar.divider()
+        max_depth = st.sidebar.number_input("The maximum depth of the tree", 1, 20, step=1, key='max_depth')
+        st.sidebar.divider()
+        bootstrap = st.sidebar.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
+        st.sidebar.divider()
+        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
+        multi_select()
+        st.sidebar.divider()
+
+        if st.sidebar.button("Classify", key="classify_RF"):
+            container.subheader("Random Forest")
+            container.divider()
+            model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
+            model_results(df, model, metrics, container)
 
 
 def model_results(df, class_names, model, metrics, container):
@@ -109,59 +163,9 @@ def main():
 
 
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
+    classified_selection(classifier)
     st.sidebar.divider()
 
-    if classifier == "Support Vector Machine (SVM)":
-        C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
-        st.sidebar.divider()
-
-        kernel = st.sidebar.radio("Kernel", ("rbf", "linear"), horizontal=True, key="kernel")
-        st.sidebar.divider()
-        gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
-        st.sidebar.divider()
-        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric')
-        multi_select()
-        st.sidebar.divider()
-
-        if st.sidebar.button("Classify", key="classify"):
-            container.subheader("Support Vector Machine (SVM) Results")
-            container.divider()
-            model = SVC(C=C, kernel=kernel, gamma=gamma)
-            model_results(df, class_names, model, metrics, container)
-
-    # Repeat above but with Logistic Regression
-    if classifier == "Logistic Regression":
-        C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C_LR')
-        st.sidebar.divider()
-        max_iter = st.sidebar.slider("Maximum number of iterations", 100, 500, key="max_iter")
-        st.sidebar.divider()
-        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_LR')
-        multi_select()
-        st.sidebar.divider()
-
-        if st.sidebar.button("Classify", key="classify_LR"):
-            container.subheader("Logistic Regression Results")
-            container.divider()
-            model = LogisticRegression(C=C, max_iter=max_iter)
-            model_results(df, model, metrics, container)
-
-    # Repeat above but with Random Forest
-    if classifier == "Random Forest":
-        n_estimators = st.sidebar.number_input("The number of trees in the forest", 100, 5000, step=10, key='n_estimators')
-        st.sidebar.divider()
-        max_depth = st.sidebar.number_input("The maximum depth of the tree", 1, 20, step=1, key='max_depth')
-        st.sidebar.divider()
-        bootstrap = st.sidebar.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
-        st.sidebar.divider()
-        #metrics = st.sidebar.multiselect("What metrics to plot?", ("Confusion Matrix", "ROC Curve", "Precision-Recall Curve"), key='metric_RF')
-        multi_select()
-        st.sidebar.divider()
-
-        if st.sidebar.button("Classify", key="classify_RF"):
-            container.subheader("Random Forest")
-            container.divider()
-            model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, bootstrap=bootstrap, n_jobs=-1)
-            model_results(df, model, metrics, container)
 
 
 if __name__ == '__main__':
