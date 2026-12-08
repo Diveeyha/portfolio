@@ -229,7 +229,7 @@ if __name__ == '__main__':
             © 2026-2027 Michelle Gianvecchio | Built with Streamlit
         </div>
     """,
-      unsafe_allow_html=True,
+  #    unsafe_allow_html=True,
   )
 
 main()
