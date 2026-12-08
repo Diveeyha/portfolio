@@ -210,14 +210,6 @@ if __name__ == '__main__':
                     width: fit-content;
                     margin: auto;
                 }
-
-                /* Hide the multiselect dropdown popover when it only shows "No results" */
-                div[data-baseweb="popover"]:has(ul[role="listbox"] li:only-child[aria-disabled="true"]) {
-                    display: none !important;
-                }
-                div[data-baseweb="popover"]:has(ul[role="listbox"]):not(:has([role="option"])) {
-                    display: none !important;
-                }
                 
                 /* Custom Copyright Footer */
                     .custom-footer {
