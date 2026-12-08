@@ -24,7 +24,7 @@ def load_data(df):
 
 def multi_select():
     options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
-    metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
+    metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options)
         
 
 @st.cache_data(persist=True)
