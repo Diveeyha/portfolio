@@ -87,7 +87,7 @@ def classifier_selection(df, class_names, classifier, container):
 def multi_select():
     options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
     metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
-
+    return metrics 
 
 def model_results(df, class_names, model, metrics, container):
 
