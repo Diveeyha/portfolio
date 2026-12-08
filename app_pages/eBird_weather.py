@@ -154,58 +154,59 @@ def main():
 if __name__ == "__main__":
   st.set_page_config(page_icon="💨",initial_sidebar_state='collapsed')
 
-  st.markdown(
+ st.markdown(
       """
         <style>
-            /* Hide default Streamlit elements */
-            #MainMenu {visibility: hidden;}
-            header {visibility: hidden;}
-            footer {visibility: hidden;}
+                /* Hide default Streamlit elements */
+                #MainMenu {visibility: hidden;}
+                header {visibility: hidden;}
+                footer {visibility: hidden;}
+                body {text-align: center}
+                p {text-align: center} 
+                button {float: center} 
 
-            /* Your custom layout rules */
-            body {text-align: center;}
-            p {text-align: center;} 
-            button {float: center;} 
-            [data-testid=stVerticalBlock] {
-                gap: 0rem;
-            }
-            [data-testid=stHorizontalBlock] {
-                gap: 0rem;
-            }
-            [data-testid=stForm] [data-testid=stHorizontalBlock] 
-            [data-testid=stHorizontalBlock] [data-testid=column] {
-                width: calc(25% - 1rem) !important;
-                flex: 1 1 calc(25% - 1rem) !important;
-                min-width: calc(20% - 1rem) !important;
-            }
-            [data-testid=stSidebarUserContent] {
-                margin-top: -75px;
-            }
-            .block-container {
-                padding-top: 1.3rem;
-                padding-bottom: 5rem; /* Keeps content above the fixed footer */
-            }
-            hr:first-child {
-                margin-top: -0.1px;
-            }
-            [data-testid="stMetricLabel"] {
-                justify-content: center;
-            }
-
-
-            /* Custom Copyright Footer */
-            .custom-footer {
-                position: fixed;
-                left: 0;
-                bottom: 0;
-                width: 100%;
-                background-color: var(--background-color);
-                color: gray;
-                text-align: center;
-                padding: 10px 0;
-                font-size: 14px;
-                z-index: 999;
-            }
+                [data-testid=stForm] [data-testid=stHorizontalBlock] 
+                [data-testid=stHorizontalBlock] [data-testid=column]
+                {
+                    width: calc(25% - 1rem) !important;
+                    flex: 1 1 calc(25% - 1rem) !important;
+                    min-width: calc(20% - 1rem) !important;
+                }
+                [data-testid=stSidebarUserContent] {
+                    margin-top: -75px;
+                }
+                .block-container {
+                    padding-top: 1.3rem;
+                    padding-bottom: 5rem;
+                }
+                hr:first-child {
+                    margin-top: -0.1px;
+                }
+                [data-testid="stMetricLabel"] {
+                    justify-content: center;
+                }
+                .stRadio [role=radiogroup]{
+                    align-items: center;
+                    justify-content: center;
+                }
+                [data-testid="stMetric"] label {
+                    width: fit-content;
+                    margin: auto;
+                }
+                
+                /* Custom Copyright Footer */
+                    .custom-footer {
+                    position: fixed;
+                    left: 0;
+                    bottom: 0;
+                    width: 100%;
+                    background-color: var(--background-color);
+                    color: gray;
+                    text-align: center;
+                    padding: 10px 0;
+                    font-size: 14px;
+                    z-index: 999;
+                }
         </style>
 
         <div class="custom-footer">
