@@ -176,11 +176,9 @@ if __name__ == '__main__':
                 p {text-align: center} 
                 button {float: center} 
 
-                hr {
-                    margin-bottom: -0.5rem;
-                }
                 hr:first-child {
-                    margin-bottom: -0.1px;
+
+                    margin-bottom: -0.1rem;
                 }
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
