@@ -186,7 +186,6 @@ if __name__ == '__main__':
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
                 }
-                [data-testid=stForm] [data-testid=stHorizontalBlock] 
                 [data-testid=stHorizontalBlock] [data-testid=column]
                 {
                     width: calc(25% - 1rem) !important;
