@@ -40,7 +40,7 @@ def classifier_selection(df, class_names, classifier, container):
         st.sidebar.divider()
         gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
         st.sidebar.divider()
-        multi_select()
+        metrics = multi_select()
         st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify"):
@@ -56,7 +56,7 @@ def classifier_selection(df, class_names, classifier, container):
         st.sidebar.divider()
         max_iter = st.sidebar.slider("Maximum number of iterations", 100, 500, key="max_iter")
         st.sidebar.divider()
-        multi_select()
+        metrics = multi_select()
         st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify_LR"):
@@ -74,7 +74,7 @@ def classifier_selection(df, class_names, classifier, container):
         st.sidebar.divider()
         bootstrap = st.sidebar.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
         st.sidebar.divider()
-        multi_select()
+        metrics = multi_select()
         st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify_RF"):
@@ -86,7 +86,7 @@ def classifier_selection(df, class_names, classifier, container):
 
 def multi_select():
     options = ["Confusion Matrix", "ROC Curve", "Precision-Recall Curve"]
-    metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
+    return metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
 
 
 def model_results(df, class_names, model, metrics, container):
