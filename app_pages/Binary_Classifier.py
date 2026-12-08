@@ -177,8 +177,8 @@ if __name__ == '__main__':
                 button {float: center} 
 
                 hr:first-child {
-                    margin-top: -1rem;
-                    margin-bottom: -1rem;
+                    margin-top: -0.5rem;
+                    margin-bottom: -5rem;
                 }
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
