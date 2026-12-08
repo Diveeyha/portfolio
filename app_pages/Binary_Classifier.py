@@ -215,6 +215,9 @@ if __name__ == '__main__':
                 div[data-baseweb="popover"]:has(ul[role="listbox"] li:only-child[aria-disabled="true"]) {
                     display: none !important;
                 }
+                div[data-baseweb="popover"]:has(ul[role="listbox"]):not(:has([role="option"])) {
+                    display: none !important;
+                }
                 
                 /* Custom Copyright Footer */
                     .custom-footer {
