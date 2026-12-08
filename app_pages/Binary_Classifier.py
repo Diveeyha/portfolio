@@ -212,7 +212,7 @@ if __name__ == '__main__':
                 }
 
                 /* Hide the multiselect dropdown popover when it only shows "No results" */
-                [data-baseweb="popover"]:has(ul[role="listbox"] li:only-child[aria-disabled="true"]) {
+                div[data-baseweb="popover"]:has(ul[role="listbox"] li:only-child[aria-disabled="true"]) {
                     display: none !important;
                 }
                 
