@@ -163,7 +163,7 @@ def main():
 
 
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
-    classified_selection(classifier)
+    classifier_selection(classifier)
     st.sidebar.divider()
 
 
