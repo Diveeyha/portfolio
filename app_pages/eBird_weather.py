@@ -154,7 +154,7 @@ def main():
 if __name__ == "__main__":
   st.set_page_config(page_icon="💨",initial_sidebar_state='collapsed')
 
- st.markdown(
+  st.markdown(
       """
         <style>
                 /* Hide default Streamlit elements */
