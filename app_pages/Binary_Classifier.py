@@ -179,7 +179,9 @@ if __name__ == '__main__':
                 hr {
                     margin-bottom: -0.5rem;
                 }
-
+                hr:first-child {
+                    margin-bottom: -0.1px;
+                }
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
                 }
