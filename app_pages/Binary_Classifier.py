@@ -117,35 +117,35 @@ def model_results(df, class_names, model, metrics, container):
 
 
 def main():
-    st.sidebar.radio("label", ["Default", "Custom"], label_visibility='collapsed', horizontal=True, key="custom")
-    st.sidebar.divider()
+    #st.sidebar.radio("label", ["Default", "Custom"], label_visibility='collapsed', horizontal=True, key="custom")
+    #st.sidebar.divider()
 
     container = st.container()
 
-    if st.session_state.custom == "Custom":
-        custom_holder = st.empty()
-        with custom_holder.container():
-            st.title("Upload Custom Binary Dataset")
-            st.markdown('#')
-            st.markdown('#')
-            col1, col2 = st.columns(2)
-            class_name1 = col1.text_input('Classification 1')
-            class_name2 = col2.text_input('Classification 2')
-            class_names = [class_name1, class_name2]
-            st.markdown('#')
-            st.markdown('#')
+    #if st.session_state.custom == "Custom":
+    #    custom_holder = st.empty()
+    #    with custom_holder.container():
+    #        st.title("Upload Custom Binary Dataset")
+    #        st.markdown('#')
+    #        st.markdown('#')
+    #        col1, col2 = st.columns(2)
+    #        class_name1 = col1.text_input('Classification 1')
+    #        class_name2 = col2.text_input('Classification 2')
+    #        class_names = [class_name1, class_name2]
+    #        st.markdown('#')
+    #        st.markdown('#')
 
-            data = st.file_uploader("Choose a file")
-        if data is not None and class_name1 != "" and class_name2 != "":
-            custom_holder.empty()
-            container.title(f"{class_name1} or {class_name2}?")
-            container.markdown('#')
-            dataset_holder = st.empty()
-            with dataset_holder.expander("Data Set"):
-                df = load_data(data)
-                st.subheader(f"{class_name1} or {class_name2} Data Set")
-                st.write(df)
-    else:
+    #        data = st.file_uploader("Choose a file")
+    #    if data is not None and class_name1 != "" and class_name2 != "":
+    #        custom_holder.empty()
+    #        container.title(f"{class_name1} or {class_name2}?")
+    #        container.markdown('#')
+    #        dataset_holder = st.empty()
+    #        with dataset_holder.expander("Data Set"):
+    #            df = load_data(data)
+    #            st.subheader(f"{class_name1} or {class_name2} Data Set")
+    #            st.write(df)
+    #else:
         container.title("Are the mushrooms edible or poisonous? 🍄")
         container.markdown('#')
         df = load_data('app_pages/mushrooms.csv')
