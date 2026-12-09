@@ -170,7 +170,6 @@ if __name__ == '__main__':
         <style>
                 /* Hide default Streamlit elements */
                 #MainMenu {visibility: hidden;}
-                header {visibility: hidden;}
                 footer {visibility: hidden;}
                 body {text-align: center}
                 p {text-align: center} 
