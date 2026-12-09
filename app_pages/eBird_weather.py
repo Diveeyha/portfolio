@@ -158,18 +158,10 @@ if __name__ == "__main__":
       """
         <style>
                 /* Hide default Streamlit elements */
-                #MainMenu {visibility: hidden;}
                 footer {visibility: hidden;}
                 body {text-align: center}
                 p {text-align: center} 
                 button {float: center} 
-
-                header[data-testid="stHeader"] {
-                    background: transparent;
-                }
-                [data-testid="stToolbar"] {
-                    visibility: hidden;
-                }
                 
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
