@@ -195,7 +195,7 @@ if __name__ == "__main__":
                 /* Custom Copyright Footer */
                     .custom-footer {
                     position: fixed;
-                    left: 0;
+                    left: 1rem;
                     bottom: 0;
                     width: 100%;
                     background-color: var(--background-color);
