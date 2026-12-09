@@ -165,6 +165,9 @@ if __name__ == "__main__":
                 button {float: center} 
 
 
+                [data-testid="stToolbar"] {
+                    visibility: hidden;
+                }
                 
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
