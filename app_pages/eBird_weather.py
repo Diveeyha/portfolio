@@ -192,18 +192,35 @@ if __name__ == "__main__":
                 }
                 
                 /* Custom Copyright Footer */
-                    .custom-footer {
+                .custom-footer {
                     position: fixed;
-                    left: 1rem;
+                    left: 0;
                     bottom: 0;
                     width: 100%;
-                    background-color: var(--background-color);
+                    background-color: var(--st-background-color, #ffffff);
                     color: gray;
                     text-align: left;
-                    padding: 10px 0;
+                    padding: 10px 1.5rem;
                     font-size: 14px;
-                    z-index: 999;
+                    z-index: 999999;
+                    transition: left 0.3s ease, width 0.3s ease; /* Smooth shift when sidebar toggles */
                 }
+
+                /* Desktop screens: offset by Streamlit's default sidebar width (21rem) */
+                @media (min-width: 768px) {
+                    /* When sidebar is expanded */
+                    body:has([data-testid="stSidebar"][aria-expanded="true"]) .custom-footer {
+                    left: 21rem;
+                    width: calc(100% - 21rem);
+                }
+
+                /* When sidebar is collapsed */
+                    body:has([data-testid="stSidebar"][aria-expanded="false"]) .custom-footer {
+                    left: 0;
+                    width: 100%;
+                }
+            
+
         </style>
 
         <div class="custom-footer">
