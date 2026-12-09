@@ -200,7 +200,7 @@ if __name__ == "__main__":
                     width: 100%;
                     background-color: var(--background-color);
                     color: gray;
-                    text-align: center;
+                    text-align: left;
                     padding: 10px 0;
                     font-size: 14px;
                     z-index: 999;
