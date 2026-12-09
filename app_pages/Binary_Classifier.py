@@ -146,14 +146,14 @@ def main():
     #            st.subheader(f"{class_name1} or {class_name2} Data Set")
     #            st.write(df)
     #else:
-        container.title("Are the mushrooms edible or poisonous? 🍄")
-        container.markdown('#')
-        df = load_data('app_pages/mushrooms.csv')
-        class_names = ['edible', 'poisonous']
-        dataset_holder = st.empty()
-        with dataset_holder.expander("Data Set"):
-            st.subheader("Mushroom Data Set (Classification)")
-            st.write(df)
+    container.title("Are the mushrooms edible or poisonous? 🍄")
+    container.markdown('#')
+    df = load_data('app_pages/mushrooms.csv')
+    class_names = ['edible', 'poisonous']
+    dataset_holder = st.empty()
+    with dataset_holder.expander("Data Set"):
+        st.subheader("Mushroom Data Set (Classification)")
+        st.write(df)
 
 
 
