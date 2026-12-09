@@ -164,9 +164,7 @@ if __name__ == "__main__":
                 p {text-align: center} 
                 button {float: center} 
 
-                header[data-testid="stHeader"] {
-                    background: transparent;
-                }
+
                 
                 [data-testid=stHorizontalBlock]{
                     gap: 0rem
