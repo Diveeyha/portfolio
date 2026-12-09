@@ -208,7 +208,7 @@ if __name__ == "__main__":
         </style>
 
         <div class="custom-footer">
-            © 2026-2027 Michelle Gianvecchio | Built with Streamlit
+            © 2026-2027 Michelle Gianvecchio
         </div>
     """,
       unsafe_allow_html=True,
