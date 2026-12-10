@@ -39,7 +39,7 @@ def classifier_selection(df, class_names, classifier, container):
         kernel = st.sidebar.radio("Kernel", ("rbf", "linear"), horizontal=True, key="kernel")
         #st.sidebar.divider()
         gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
-        st.sidebar.divider()
+        #st.sidebar.divider()
         metrics = multi_select()
         #st.sidebar.divider()
 
@@ -159,7 +159,7 @@ def main():
 
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
     classifier_selection(df, class_names, classifier, container)
-    st.sidebar.divider()
+    #st.sidebar.divider()
 
 
 
