@@ -32,16 +32,16 @@ def split(df):
 
 def classifier_selection(df, class_names, classifier, container):
     if classifier == "Support Vector Machine (SVM)":
-        st.sidebar.divider()
+        #st.sidebar.divider()
         C = st.sidebar.number_input("C (Regularization parameter)", 0.01, 10.0, step=0.01, key='C')
-        st.sidebar.divider()
+        #st.sidebar.divider()
 
         kernel = st.sidebar.radio("Kernel", ("rbf", "linear"), horizontal=True, key="kernel")
-        st.sidebar.divider()
+        #st.sidebar.divider()
         gamma = st.sidebar.radio("Gamma (Kernel Coefficient)", ("scale", "auto"), horizontal=True, key="gamma")
         st.sidebar.divider()
         metrics = multi_select()
-        st.sidebar.divider()
+        #st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify"):
             container.subheader("Support Vector Machine (SVM) Results")
