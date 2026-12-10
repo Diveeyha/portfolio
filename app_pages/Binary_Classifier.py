@@ -132,7 +132,7 @@ def main():
     #            st.write(df)
     #else:
     container.title("Binary Classifier", text_alignment="center", width="stretch")
-    container.subheader("Are the mushrooms Edible or Poisonous? 🍄", text_alignment="center")
+    container.caption("Are the mushrooms Edible or Poisonous? 🍄", text_alignment="center")
     container.markdown('#')
     df = load_data('app_pages/mushrooms.csv')
     class_names = ['edible', 'poisonous']
