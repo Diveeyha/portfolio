@@ -74,8 +74,8 @@ def multi_select():
     metrics = st.sidebar.multiselect("What metrics to plot?", options,  default=options, key='metric')
     return metrics 
 
-def model_results(df, class_names, model, metrics, container):
 
+def model_results(df, class_names, model, metrics, container):
     x_train, x_test, y_train, y_test = split(df)
     model.fit(x_train, y_train)
     accuracy = model.score(x_test, y_test)
@@ -131,7 +131,7 @@ def main():
     #            st.subheader(f"{class_name1} or {class_name2} Data Set")
     #            st.write(df)
     #else:
-    container.title("Are the mushrooms edible or poisonous? 🍄")
+    container.title("Edible or Poisonous? 🍄")
     container.markdown('#')
     df = load_data('app_pages/mushrooms.csv')
     class_names = ['edible', 'poisonous']
