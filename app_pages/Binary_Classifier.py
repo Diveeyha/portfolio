@@ -157,9 +157,7 @@ if __name__ == '__main__':
                 p {text-align: center} 
                 button {float: center} 
 
-                [data-testid=stSidebarUserContent] {
-                    margin-top: -75px;
-                }
+
                 hr:first-child {
                     margin-top: -0.5rem;
                     margin-bottom: -0.5rem;
