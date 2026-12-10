@@ -59,11 +59,8 @@ def classifier_selection(df, class_names, classifier, container):
     if classifier == "Random Forest":
         n_estimators = st.sidebar.number_input("The number of trees in the forest", 100, 5000, step=10, key='n_estimators')
         max_depth = st.sidebar.number_input("The maximum depth of the tree", 1, 20, step=1, key='max_depth')
-        st.sidebar.divider()
         bootstrap = st.sidebar.radio("Bootstrap samples when building trees", (True, False), horizontal=True, key='boostrap')
-        st.sidebar.divider()
         metrics = multi_select()
-        st.sidebar.divider()
 
         if st.sidebar.button("Classify", key="classify_RF"):
             container.subheader("Random Forest")
@@ -143,11 +140,8 @@ def main():
         st.subheader("Mushroom Data Set (Classification)")
         st.write(df)
 
-
-
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
     classifier_selection(df, class_names, classifier, container)
-    #st.sidebar.divider()
 
 
 
