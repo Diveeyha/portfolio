@@ -135,7 +135,7 @@ def main():
     container.caption("Are the mushrooms Edible or Poisonous? 🍄", text_alignment="center")
     container.markdown('#')
     df = load_data('app_pages/mushrooms.csv')
-    class_names = ['edible', 'poisonous']
+    class_names = ['Edible', 'Poisonous']
     dataset_holder = st.empty()
     with dataset_holder.expander("Data Set"):
         st.subheader("Mushroom Data Set (Classification)")
@@ -143,7 +143,6 @@ def main():
 
     classifier = st.sidebar.selectbox("Classifier", ("Support Vector Machine (SVM)", "Logistic Regression", "Random Forest"))
     classifier_selection(df, class_names, classifier, container)
-
 
 
 if __name__ == '__main__':
