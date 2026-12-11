@@ -4,16 +4,15 @@ st.set_page_config(page_title="My Streamlit App",page_icon="🎈")
 
 st.title("🎈 My Bio")
 
-
-    
 st.markdown(
-    """
+      """
         <style>
                 /* Hide default Streamlit elements */
                 #MainMenu {visibility: hidden;}
                 body {text-align: center}
                 p {text-align: center} 
                 button {float: center} 
+
 
                 hr:first-child {
                     margin-top: -0.5rem;
