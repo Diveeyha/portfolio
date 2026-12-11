@@ -6,8 +6,8 @@ st.title("🎈 My Bio")
 
 
     
-  st.markdown(
-      """
+st.markdown(
+    """
         <style>
                 /* Hide default Streamlit elements */
                 #MainMenu {visibility: hidden;}
