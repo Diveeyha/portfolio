@@ -6,6 +6,7 @@ st.header("Master's Thesis Work")
 st.caption("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("Used R to calculate and analyze energetic condition (SMI) of thrushes (Hemit Thrush, Swainson's Thrush, and Veery). Had to clean up 35 seasons of data")
 
+st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a better understanding of how the factors in our models work together as a whole, rather than analyzing them separately, as is common with other statistical analyses (e.g., simple linear regression and general linear models). Conceptualizing complicated systems comprehensively and coherently is one of the many strengths of path analysis and why it makes for an excellent tool for analyzing ecological systems. ")
 st.markdown(
       """
         <style>
