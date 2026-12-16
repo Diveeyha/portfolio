@@ -29,19 +29,13 @@ st.caption("Capture date was standardized to compare spring and autumn and was f
 "We used the differences between the Julian capture date and the median date (with zero being equal to the ",
 "median capture date by season for each species) for the analyses.")
 
-st.caption("We calculated energetic condition based on a
-scaled mass index (SMI) of body condition for each
-bird (Peig and Green 2009, 2010): SMI 5 Mass of
-the individual * (Mean wing chord of the entire population/
-Wing chord of the individual)^(Slope/R),
-where R and Slope are from the standardized major
-axis regression of the population (Unflattened wing
-chord: Body mass). The SMI was used to estimate
-each individual’s mass to reflect what it would be if
-their body size (i.e., unflattened wing chord) were equal to the population mean. Using a body size–
-corrected mass enabled us to directly compare each
-individual’s energetic condition within the population
-sample for each species")
+st.caption("We calculated energetic condition based on a scaled mass index (SMI) of body condition for each",
+"bird (Peig and Green 2009, 2010): SMI 5 Mass of the individual * (Mean wing chord of the entire population/",
+"Wing chord of the individual)^(Slope/R), where R and Slope are from the standardized major axis regression", 
+"of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass",
+"to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population", 
+"mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition", 
+"within the population sample for each species")
 
 
 
