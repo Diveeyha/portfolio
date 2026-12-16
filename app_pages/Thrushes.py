@@ -6,36 +6,36 @@ st.header("Master's Thesis Work")
 st.caption("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("Used R to calculate and analyze energetic condition (SMI) of thrushes (Hemit Thrush, Swainson's Thrush, and Veery). Had to clean up 35 seasons of data")
 
-st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a", 
-"better understanding of how the factors in our models work together as a whole, rather than analyzing them separately,", 
-"as is common with other statistical analyses (e.g., simple linear regression and general linear models).", 
-"Conceptualizing complicated systems comprehensively and coherently is one of the many strengths of path analysis", 
-"and why it makes for an excellent tool for analyzing ecological systems.")
+st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a") 
+st.caption("better understanding of how the factors in our models work together as a whole, rather than analyzing them separately,") 
+st.caption("as is common with other statistical analyses (e.g., simple linear regression and general linear models).") 
+st.caption("Conceptualizing complicated systems comprehensively and coherently is one of the many strengths of path analysis") 
+st.caption("and why it makes for an excellent tool for analyzing ecological systems.")
 
-st.caption("We used path analysis to study the effects of season, capture date,hour captured, and age on the variation in the",
-"energetic condition in each Catharus thrush species. Path analysis, a type of structural equation modeling, can be used",
-"to model complex ecological systems that include hypothesized direct and indirect effects arranged in a network of interrelated",
-"variables")
+st.caption("We used path analysis to study the effects of season, capture date,hour captured, and age on the variation in the")
+st.caption("energetic condition in each Catharus thrush species. Path analysis, a type of structural equation modeling, can be used")
+st.caption("to model complex ecological systems that include hypothesized direct and indirect effects arranged in a network of interrelated")
+st.caption("variables")
 
-st.caption("We chose to use path analysis over other modeling techniques to examine not only the direct effects on SMI but",
-"also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the", 
-"mediating variable and to determine the direct effects independent of any indirect effects.")
+st.caption("We chose to use path analysis over other modeling techniques to examine not only the direct effects on SMI but")
+st.caption("also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the") 
+st.caption("mediating variable and to determine the direct effects independent of any indirect effects.")
 
-st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries. We compiled data by season for", 
-"all years because analyzing interannual variation was not of interest to this study.")
+st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries. We compiled data by season for") 
+st.caption("all years because analyzing interannual variation was not of interest to this study.")
 
-st.caption("Capture date was standardized to compare spring and autumn and was found by subtracting a bird’s",
-"capture day from the median passage day for that season (as in Holzschuh and Deutschlander 2016). ",
-"We used the differences between the Julian capture date and the median date (with zero being equal to the ",
-"median capture date by season for each species) for the analyses.")
+st.caption("Capture date was standardized to compare spring and autumn and was found by subtracting a bird’s")
+st.caption("capture day from the median passage day for that season (as in Holzschuh and Deutschlander 2016). ")
+st.caption("We used the differences between the Julian capture date and the median date (with zero being equal to the ")
+st.caption("median capture date by season for each species) for the analyses.")
 
-st.caption("We calculated energetic condition based on a scaled mass index (SMI) of body condition for each",
-"bird (Peig and Green 2009, 2010): SMI 5 Mass of the individual * (Mean wing chord of the entire population/",
-"Wing chord of the individual)^(Slope/R), where R and Slope are from the standardized major axis regression", 
-"of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass",
-"to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population", 
-"mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition", 
-"within the population sample for each species")
+st.caption("We calculated energetic condition based on a scaled mass index (SMI) of body condition for each")
+st.caption("bird (Peig and Green 2009, 2010): SMI 5 Mass of the individual * (Mean wing chord of the entire population/")
+st.caption("Wing chord of the individual)^(Slope/R), where R and Slope are from the standardized major axis regression") 
+st.caption("of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass")
+st.caption("to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population") 
+st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
+st.caption("within the population sample for each species")
 
 
 
