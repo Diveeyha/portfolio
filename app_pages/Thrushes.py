@@ -12,23 +12,14 @@ st.caption("we were able to use path analysis to analyze the direct and indirect
 "Conceptualizing complicated systems comprehensively and coherently is one of the many strengths of path analysis", 
 "and why it makes for an excellent tool for analyzing ecological systems.")
 
-st.caption("We used path analysis to study the effects of season, capture date,
-hour captured, and age on the variation in the
-energetic condition in each Catharus thrush species.
-Path analysis, a type of structural equation
-modeling, can be used to model complex ecological
-systems that include hypothesized direct and
-indirect effects arranged in a network of interrelated
-variables")
+st.caption("We used path analysis to study the effects of season, capture date,hour captured, and age on the variation in the",
+"energetic condition in each Catharus thrush species. Path analysis, a type of structural equation modeling, can be used",
+"to model complex ecological systems that include hypothesized direct and indirect effects arranged in a network of interrelated",
+"variables")
 
-st.caption("We chose to use path analysis
-over other modeling techniques to examine
-not only the direct effects on SMI but also the
-indirect effects to see if the variation explained by
-the explanatory variable was due entirely or in
-part to the mediating variable and to determine
-the direct effects independent of any indirect
-effects.")
+st.caption("We chose to use path analysis over other modeling techniques to examine not only the direct effects on SMI but",
+"also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the", 
+"mediating variable and to determine the direct effects independent of any indirect effects.")
 
 st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries. We compiled data by season for", 
 "all years because analyzing interannual variation was not of interest to this study.")
