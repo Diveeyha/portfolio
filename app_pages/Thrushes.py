@@ -10,8 +10,8 @@ import re
 def image_to_base64(img):
     if img:
         with BytesIO() as buffer:
-            img.save(buffer, 'jpeg')  # 'png' or 'jpeg'
-            return base64.b64encode(buffer.getvalue()).decode()
+            img.save(buffer, format="PNG")  # 'png' or 'tiff'
+            return base64.b64encode(buffer.getvalue()).decode("utf-8")
 
 
 def image_formatter(url):
