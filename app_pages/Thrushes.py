@@ -1,4 +1,38 @@
 import streamlit as st
+import requests
+from PIL import Image
+from io import BytesIO
+import pandas as pd
+import base64
+import re
+
+
+def image_to_base64(img):
+    if img:
+        with BytesIO() as buffer:
+            img.save(buffer, 'jpeg')  # 'png' or 'jpeg'
+            return base64.b64encode(buffer.getvalue()).decode()
+
+
+def image_formatter(url):
+    try:
+        response = requests.get(url)
+        response.raise_for_status()
+        current_image = Image.open(BytesIO(response.content))
+        image_link = f'<img src="data:image/jpeg;base64,{image_to_base64(current_image)}" style="width:100%">'
+        fig_caption = '© '+(re.search(r'.*-([^.]+)', url.removesuffix('jpg'))[1]).replace("_", " ")
+        return f'<p style="color:Gray; font-size: 0.75em;">{image_link + fig_caption}</p>'
+    except Exception as e:
+        # st.error(f"Error fetching image from URL: {e}")
+        return ""
+
+# def sci_name_formatter(txt):
+#     return display( HTML( df.to_html().replace("\\n","<br>") ) )
+
+# @st.cache_data
+def convert_df(input_df):
+    return input_df.to_html(escape=False, formatters=dict(Outer=image_formatter),
+                            index=False, header=False).replace("\\n", "<i><br>")
 
 st.set_page_config(page_title="MS Thesis Work",page_icon="🕊️")
 
@@ -37,7 +71,16 @@ st.caption("to reflect what it would be if their body size (i.e., unflattened wi
 st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
 st.caption("within the population sample for each species")
 
-
+df2 = pd.DataFrame(
+      {
+      'Species': ["blah", "IDK", "lalala"],
+      'Outer': [ , ],
+      }
+)
+st.subheader("Swallowtails (Papilionidae)")
+html_view2 = convert_df(df2)
+st.markdown(html_view2, unsafe_allow_html=True)
+st.markdown("#")
 
 
 st.markdown(
