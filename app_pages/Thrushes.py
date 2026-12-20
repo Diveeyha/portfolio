@@ -21,8 +21,8 @@ def image_formatter(url):
         current_image = Image.open(BytesIO(response.content))
         
         # Convert CMYK/16-bit TIFF modes so web encoding won't fail
-        if current_image.mode not in ("RGB", "RGBA"):
-            current_image = current_image.convert("RGBA")
+        if current_image.mode not in ("RGB", "RGBA", "L"):
+            current_image = current_image.convert("RGB")
 
         # Render as PNG (browsers like Chrome/Firefox cannot render raw TIFF data URIs)
         image_link = f'<img src="data:image/png;base64,{image_to_base64(current_image)}" style="width:100%">'
