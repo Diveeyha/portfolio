@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 import numpy as np
 import requests
 from PIL import Image
+import pandas as pd
 
 
 def image_to_base64(img):
