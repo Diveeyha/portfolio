@@ -74,7 +74,10 @@ st.caption("within the population sample for each species")
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
-      'Outer': [ , ],
+      'Outer': [ "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/DOA to SMI - SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Age to SMI - SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour to SMI - SWTH.tiff",
+               ],
       }
 )
 st.subheader("Swallowtails (Papilionidae)")
