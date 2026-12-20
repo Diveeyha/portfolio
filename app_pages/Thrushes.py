@@ -33,7 +33,9 @@ def image_formatter(url):
         fig_caption = f'© {match[1].replace("_", " ")}' if match else ""
 
         return f'<p style="color:Gray; font-size: 0.75em;">{image_link + fig_caption}</p>'
-      except Exception as e:
+    except Exception as e:
+        # st.error(f"Error fetching image from URL: {e}")
+        return ""
 
 # def sci_name_formatter(txt):
 #     return display( HTML( df.to_html().replace("\\n","<br>") ) )
