@@ -28,9 +28,9 @@ def image_formatter(url):
         image_link = f'<img src="data:image/png;base64,{image_to_base64(current_image)}" style="width:100%">'
 
         # Strip .tiff or .tif (case-insensitive) instead of 'jpg'
-        clean_url = re.sub(r"\.tiff?$", "", url, flags=re.IGNORECASE)
-        match = re.search(r".*-([^.]+)", clean_url)
-        fig_caption = f'© {match[1].replace("_", " ")}' if match else ""
+        #clean_url = re.sub(r"\.tiff?$", "", url, flags=re.IGNORECASE)
+        #match = re.search(r".*-([^.]+)", clean_url)
+        #fig_caption = f'© {match[1].replace("_", " ")}' if match else ""
 
         return f'<p style="color:Gray; font-size: 0.75em;">{image_link + fig_caption}</p>'
     except Exception as e:
@@ -43,7 +43,7 @@ def image_formatter(url):
 # @st.cache_data
 def convert_df(input_df):
     return input_df.to_html(escape=False, formatters=dict(Outer=image_formatter),
-                            index=False, header=False).replace("\\n", "<i><br>")
+                            index=False, header=False).replace("\\n", "<br>")
 
 st.set_page_config(page_title="MS Thesis Work",page_icon="🕊️")
 
