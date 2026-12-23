@@ -56,8 +56,8 @@ df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
       'Outer': ["Outer/DOA_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
-               "https://githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Age_to_SMI-SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
                ],
       }
 )
