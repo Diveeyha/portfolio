@@ -88,9 +88,8 @@ df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
       'Outer': ["https://github.com/Diveeyha/portfolio/blob/main/app_pages/Outer/DOA_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
-               #"https://raw.githubusercontent.com/Diveeyha/main/portfolio/app_pages/Outer/Hour to SMI - SWTH.tiff",
-                "https://raw.githubusercontent.com/Diveeyha/Butterfly/main/Outer/Black_Swallowtail_Outer-MarylandBiodiversity.jpg"
+               "https://github.com/Diveeyha/portfolio/blob/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
+               "https://github.com/Diveeyha/portfolio/blob/main/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
                ],
       }
 )
