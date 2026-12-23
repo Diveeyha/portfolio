@@ -212,8 +212,9 @@ if __name__ == '__main__':
                     body:has([data-testid="stSidebar"][aria-expanded="true"]) .custom-footer {
                     left: 21rem;
                     width: calc(100% - 21rem);
+                    }
                 }
-
+                
                 /* When sidebar is collapsed */
                     body:has([data-testid="stSidebar"][aria-expanded="false"]) .custom-footer {
                     left: 0;
