@@ -32,11 +32,11 @@ def image_formatter(url):
         # Strip .tiff or .tif (case-insensitive) instead of 'jpg'
         #clean_url = re.sub(r"\.tiff?$", "", url, flags=re.IGNORECASE)
         #match = re.search(r".*-([^.]+)", clean_url)
-        #fig_caption = f'© {match[1].replace("_", " ")}' if match else ""
+        fig_caption = f'© {match[1].replace("_", " ")}' if match else ""
 
         return f'<p style="color:Gray; font-size: 0.75em;">{image_link + fig_caption}</p>'
     except Exception as e:
-        # st.error(f"Error fetching image from URL: {e}")
+        st.error(f"Error fetching image from URL: {e}")
         return ""
 
 # def sci_name_formatter(txt):
