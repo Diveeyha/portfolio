@@ -87,10 +87,6 @@ st.caption("to reflect what it would be if their body size (i.e., unflattened wi
 st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
 st.caption("within the population sample for each species")
 
-response = requests.get(safe_url)
-st.write("Status:", response.status_code, "Type:", response.headers.get("Content-Type"))
-st.write("First 100 bytes:", response.content[:100])
-
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
