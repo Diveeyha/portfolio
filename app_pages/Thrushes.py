@@ -131,7 +131,7 @@ st.markdown(
                 }
 
                 .block-container {
-                    padding-top: 1.3rem;
+                    padding-top: 3.5rem;
                     padding-bottom: 5rem;
                 }
 
@@ -168,6 +168,7 @@ st.markdown(
                     body:has([data-testid="stSidebar"][aria-expanded="true"]) .custom-footer {
                     left: 21rem;
                     width: calc(100% - 21rem);
+                    }
                 }
 
                 /* When sidebar is collapsed */
