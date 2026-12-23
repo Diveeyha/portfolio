@@ -16,28 +16,31 @@ def image_to_base64(img):
             return base64.b64encode(buffer.getvalue()).decode("utf-8")
 
 
-def image_formatter(url):
-    try:
-        response = requests.get(url)
-        response.raise_for_status()
-        current_image = Image.open(BytesIO(response.content))
-        
-        # Convert CMYK/16-bit TIFF modes so web encoding won't fail
-        if current_image.mode not in ("RGB", "RGBA", "L"):
-            current_image = current_image.convert("RGB")
+def image_formatter(path_or_url):
+  try:
+    if path_or_url.startswith("http"):
+      # Fetch external web URLs
+      safe_url = quote(path_or_url, safe=":/")
+      response = requests.get(safe_url)
+      response.raise_for_status()
+      current_image = Image.open(BytesIO(response.content))
+    else:
+      # Read directly from your cloned repo on Streamlit's server
+      current_image = Image.open(path_or_url)
 
-        # Render as PNG (browsers like Chrome/Firefox cannot render raw TIFF data URIs)
-        image_link = f'<img src="data:image/png;base64,{image_to_base64(current_image)}" style="width:100%">'
+    if current_image.mode not in ("RGB", "RGBA", "L"):
+      current_image = current_image.convert("RGB")
 
-        # Strip .tiff or .tif (case-insensitive) instead of 'jpg'
-        #clean_url = re.sub(r"\.tiff?$", "", url, flags=re.IGNORECASE)
-        #match = re.search(r".*-([^.]+)", clean_url)
-        fig_caption = f'© {match[1].replace("_", " ")}' if match else ""
-
-        return f'<p style="color:Gray; font-size: 0.75em;">{image_link + fig_caption}</p>'
-    except Exception as e:
-        st.error(f"Error fetching image from URL: {e}")
-        return ""
+    image_link = (
+        '<img'
+        f' src="data:image/png;base64,{image_to_base64(current_image)}"'
+        ' style="width:100%">'
+    )
+    return f'<p style="color:Gray; font-size: 0.75em;">{image_link}</p>'
+  except Exception as e:
+    st.error(f"Error loading {path_or_url}: {e}")
+    return ""
+      
 
 # def sci_name_formatter(txt):
 #     return display( HTML( df.to_html().replace("\\n","<br>") ) )
@@ -91,9 +94,9 @@ st.write("First 100 bytes:", response.content[:100])
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
-      'Outer': ["https://github.com/Diveeyha/portfolio/blob/main/app_pages/Outer/DOA_to_SMI-SWTH.tiff",
-               "https://github.com/Diveeyha/portfolio/blob/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
-               "https://github.com/Diveeyha/portfolio/blob/main/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
+      'Outer': ["Outer/DOA_to_SMI-SWTH.tiff",
+               "https://github.com/Diveeyha/portfolio/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
+               "https://githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
                ],
       }
 )
