@@ -87,9 +87,9 @@ st.caption("within the population sample for each species")
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
-      'Outer': [ "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/DOA to SMI - SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Age to SMI - SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour to SMI - SWTH.tiff",
+      'Outer': [ "https://raw.githubusercontent.com/Diveeyha/portfolio/app_pages/main/Outer/DOA to SMI - SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Age to SMI - SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/main/portfolio/app_pages/Outer/Hour to SMI - SWTH.tiff",
                ],
       }
 )
