@@ -2,7 +2,7 @@ import streamlit as st
 import base64
 from io import BytesIO
 import re
-from urllib.parse import urlparse
+from urllib.parse import quote
 import numpy as np
 import requests
 from PIL import Image
