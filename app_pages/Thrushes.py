@@ -52,6 +52,22 @@ def convert_df(input_df):
 
 st.set_page_config(page_title="MS Thesis Work",page_icon="🕊️")
 
+df2 = pd.DataFrame(
+      {
+      'Species': ["blah", "IDK", "lalala"],
+      'Outer': ["Outer/DOA_to_SMI-SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
+               "https://githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
+               ],
+      }
+)
+st.subheader("Swallowtails (Papilionidae)")
+html_view2 = convert_df(df2)
+st.markdown(html_view2, unsafe_allow_html=True)
+st.markdown("#")
+
+
+
 st.header("Master's Thesis Work")
 st.caption("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("Used R to calculate and analyze energetic condition (SMI) of thrushes (Hemit Thrush, Swainson's Thrush, and Veery). Had to clean up 35 seasons of data")
@@ -87,19 +103,7 @@ st.caption("to reflect what it would be if their body size (i.e., unflattened wi
 st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
 st.caption("within the population sample for each species")
 
-df2 = pd.DataFrame(
-      {
-      'Species': ["blah", "IDK", "lalala"],
-      'Outer': ["Outer/DOA_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
-               "https://githubusercontent.com/Diveeyha/portfolio/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
-               ],
-      }
-)
-st.subheader("Swallowtails (Papilionidae)")
-html_view2 = convert_df(df2)
-st.markdown(html_view2, unsafe_allow_html=True)
-st.markdown("#")
+
 
 
 st.markdown(
