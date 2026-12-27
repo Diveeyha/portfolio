@@ -10,7 +10,7 @@ pages = [eBird_weather, binary_classifier]
 
 pg = st.navigation(
     {
-        home_page,
+        "Home": home_page,
         "Examples": [pages], 
         "Master's Thesis": [thrushes, warblers], position="hidden"
     }
