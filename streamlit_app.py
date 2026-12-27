@@ -12,9 +12,9 @@ pg = st.navigation(
     {
         home_page,
         "Examples": pages, 
-        "Master's Thesis": [thrushes, warblers],
+        "Master's Thesis": [thrushes, warblers], position="hidden"
     }
-        position="hidden"
+        
 )
 
 #Draw custom nav FIRST in the sidebar
