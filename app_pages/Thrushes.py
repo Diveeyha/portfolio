@@ -94,7 +94,12 @@ st.caption("within the population sample for each species")
 #was autumn 1999, the second was spring 2000, the third was autumn 2000, and so on). This variable was used as a 
 #random effect to account for environmental variation that may have been present between migratory periods. 
 
-#We used Welch’s t-test to make across season and age class comparisons of energetic condition (SMI) for each species because it is robust to unequal sample sizes and does not assume homogeneity of the variance (Moser and Stevens 1992). Since we had large sample sizes, we could assume that our sample was approximately normally distributed based on the central limit theorem (Lumley et al. 2002, Ghasemi and Zahediasl 2012). We evaluated all statistical significance tests at α = 0.05. All statistical analyses (including path analysis model generation described below) were run in R version 4.0.3 (R Core Team 2021).
+#We used Welch’s t-test to make across season and age class comparisons of energetic condition (SMI) for each species 
+#because it is robust to unequal sample sizes and does not assume homogeneity of the variance (Moser and Stevens 1992). 
+#Since we had large sample sizes, we could assume that our sample was approximately normally distributed based on the 
+#central limit theorem (Lumley et al. 2002, Ghasemi and Zahediasl 2012). We evaluated all statistical significance 
+#tests at α = 0.05. All statistical analyses (including path analysis model generation described below) were run in 
+#R version 4.0.3 (R Core Team 2021).
 
 df2 = pd.DataFrame(
       {
