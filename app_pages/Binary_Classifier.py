@@ -85,7 +85,6 @@ def model_results(df, class_names, model, metrics, container):
     col1.metric("Accuracy", f'{accuracy:.2f}')
     col2.metric("Precision", f'{precision_score(y_test, y_pred, labels=class_names):.2f}')
     col3.metric("Recall", f'{recall_score(y_test, y_pred, labels=class_names):.2f}')
-    st.divider()
 
     if 'Confusion Matrix' in metrics:
         with container.expander("Confusion Matrix"):
