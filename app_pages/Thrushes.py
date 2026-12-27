@@ -101,6 +101,8 @@ st.caption("within the population sample for each species")
 #tests at α = 0.05. All statistical analyses (including path analysis model generation described below) were run in 
 #R version 4.0.3 (R Core Team 2021).
 
+#We tested season as a significant grouping variable for each model using multi-group analysis from the lavaan package (Rosseel 2012) in R (R Core Team 2021). We chose to use lavaan for the multi-group analyses because it provided the flexibility of implementation and informative results. All models for each species were significantly different when comparing spring and autumn using multi-group estimation (HETH: χ2 = 82.2; df = 2, 8; P < 0.001; SWTH: χ2 = 131.2; df = 2, 8; P < 0.001; VEER: χ2 = 41.5; df = 2, 8; P < 0.001; Supplemental Table 1). 
+
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
