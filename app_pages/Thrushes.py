@@ -60,6 +60,7 @@ st.markdown("""I wrote my own program using R to:
 -conducted exploratory data analysis
     
 -Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
+""")
 st.caption("Cleaned up 35 seasons of data")
 
 st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a") 
