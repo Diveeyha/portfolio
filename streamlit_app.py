@@ -18,9 +18,9 @@ pg = st.navigation(
 )
 
 #Draw custom nav FIRST in the sidebar
-with st.sidebar:
-    for page in pages:
-        st.page_link(page)
-    st.divider()
+#with st.sidebar:
+#    for page in pages:
+#        st.page_link(page)
+#    st.divider()
 
 pg.run()
