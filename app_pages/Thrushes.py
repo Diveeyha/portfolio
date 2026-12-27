@@ -54,12 +54,12 @@ def convert_df(input_df):
 st.header("Confirmatory Path Analysis")
 #st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("I studied the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI) of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery)." )
-st.write("""
+st.write('''
 -I wrote my own program using R to:
 -clean, screen, and validate 35 seasons of bird banding data
 -conducted exploratory data analysis
 -Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
-""")
+''')
 st.caption("Cleaned up 35 seasons of data")
 
 st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a") 
