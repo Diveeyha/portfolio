@@ -4,10 +4,18 @@ home_page = st.Page("app_pages/Home.py", title="Home", icon="🏠", default=True
 eBird_weather = st.Page("app_pages/eBird_weather.py", title="eBird Weather", icon="💨")
 binary_classifier = st.Page("app_pages/Binary_Classifier.py", title="Binary Classifier", icon="🍄")
 thrushes = st.Page("app_pages/Thrushes.py", title="Thrushes", icon="🕊️")
+warblers = st.Page("app_pages/Warblers.py", title="Warberls", icon="🕊️"
 
-pages = [home_page, eBird_weather, binary_classifier, thrushes]
+pages = [eBird_weather, binary_classifier]
 
-pg = st.navigation(pages, position="hidden")
+pg = st.navigation(
+    {
+        home_page,
+        "Examples": pages, 
+        "Master's Thesis": [thrushes, warblers],
+        position="hidden")
+    }
+)
 
 #Draw custom nav FIRST in the sidebar
 with st.sidebar:
