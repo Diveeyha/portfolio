@@ -87,7 +87,7 @@ st.caption("of the population (Unflattened wing chord: Body mass). The SMI was u
 st.caption("to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population") 
 st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
 st.caption("within the population sample for each species")
-
+#Capture date was standardized to compare spring and autumn using a median date, calculated for each season by year (as in Holzschuh and Deutschlander 2016). We used the differences between the Julian capture date and the median date (with zero being equal to the median capture date by season for each species) for the analyses. Each migratory period was also assigned a unique value (i.e., 1-35) that differentiated it from another (i.e., the first migratory period was autumn 1999, the second was spring 2000, the third was autumn 2000, and so on). This variable was used as a random effect to account for environmental variation that may have been present between migratory periods. 
 
 df2 = pd.DataFrame(
       {
