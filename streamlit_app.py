@@ -12,7 +12,7 @@ pg = st.navigation(
     {
         "": [home_page],
         "Examples": [eBird_weather, binary_classifier], 
-        "Master's Thesis": [thrushes, warblers]
+        "Master's Thesis Work": [thrushes, warblers]
     }
         
 )
