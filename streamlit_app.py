@@ -12,7 +12,7 @@ pg = st.navigation(
     {
         "Home": home_page,
         "Examples": [pages], 
-        "Master's Thesis": [thrushes, warblers], position="hidden"
+        "Master's Thesis": [thrushes, warblers]
     }
         
 )
