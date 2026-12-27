@@ -52,7 +52,7 @@ def convert_df(input_df):
 
 
 st.header("Confirmatory Path Analysis")
-st.caption("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
+st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("Used R to calculate and analyze energetic condition (SMI) of thrushes (Hemit Thrush, Swainson's Thrush, and Veery). Had to clean up 35 seasons of data")
 
 st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a") 
