@@ -50,10 +50,8 @@ def convert_df(input_df):
     return input_df.to_html(escape=False, formatters=dict(Outer=image_formatter),
                             index=False, header=False).replace("\\n", "<br>")
 
-st.set_page_config(page_title="MS Thesis Work",page_icon="🕊️")
 
-
-st.header("Master's Thesis Work")
+st.header("Confirmatory Path Analysis")
 st.caption("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("Used R to calculate and analyze energetic condition (SMI) of thrushes (Hemit Thrush, Swainson's Thrush, and Veery). Had to clean up 35 seasons of data")
 
@@ -147,7 +145,7 @@ st.caption("within the population sample for each species")
 #may imply causality; however, it is important to note that this is strictly an observational study with 
 #the defined pathways representing “causal hypotheses” rather than true causality (Streiner 2005).
 
-
+st.caption("For more information see this document or ask me directly for a copy https://www.tandfonline.com/doi/full/10.1676/22-00073")
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
