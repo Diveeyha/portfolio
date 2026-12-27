@@ -14,7 +14,7 @@ pg = st.navigation(
         "Examples": pages, 
         "Master's Thesis": [thrushes, warblers],
     }
-        position="hidden")
+        position="hidden"
 )
 
 #Draw custom nav FIRST in the sidebar
