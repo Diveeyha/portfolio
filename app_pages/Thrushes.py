@@ -56,9 +56,9 @@ st.header("Confirmatory Path Analysis")
 st.caption("I studied the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI) of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery)." )
 st.write("""
 I wrote my own program using R to:
-    * clean, screen, and validate 35 seasons of bird banding data  
-    * conducted exploratory data analysis 
-    * Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
+* clean, screen, and validate 35 seasons of bird banding data  
+* conducted exploratory data analysis 
+* Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
 """)
 st.caption("Cleaned up 35 seasons of data")
 
