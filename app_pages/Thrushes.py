@@ -53,7 +53,10 @@ def convert_df(input_df):
 
 st.header("Confirmatory Path Analysis")
 #st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
-st.write("I studied the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI) of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery)." )
+st.write("I used CPA to study the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI) 
+of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery). We chose CPA over other modeling techniques to examine not only the direct effects on SMI but
+also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the
+mediating variable and to determine the direct effects independent of any indirect effects." )
 
 st.text("""
 I wrote my own program using R to:
@@ -69,18 +72,7 @@ I wrote my own program using R to:
 #period as a random effect (see below). Therefore, we chose to establish separate models by season using a 
 #local estimation approach of path analysis (Grace et al. 2012) or confirmatory path analysis (CPA; Shipley 
 #2009, Lefcheck 2016) implemented by the R packages piecewiseSEM (Lefcheck 2016) and nlme (Pinheiro et al. 2015)
-st.caption("Cleaned up 35 seasons of data")
 
-st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a") 
-st.caption("better understanding of how the factors in our models work together as a whole, rather than analyzing them separately,") 
-st.caption("as is common with other statistical analyses (e.g., simple linear regression and general linear models).") 
-st.caption("Conceptualizing complicated systems comprehensively and coherently is one of the many strengths of path analysis") 
-st.caption("and why it makes for an excellent tool for analyzing ecological systems.")
-
-st.caption("We used path analysis to study the effects of season, capture date,hour captured, and age on the variation in the")
-st.caption("energetic condition in each Catharus thrush species. Path analysis, a type of structural equation modeling, can be used")
-st.caption("to model complex ecological systems that include hypothesized direct and indirect effects arranged in a network of interrelated")
-st.caption("variables")
 
 st.caption("We chose to use path analysis over other modeling techniques to examine not only the direct effects on SMI but")
 st.caption("also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the") 
