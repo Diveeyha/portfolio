@@ -54,12 +54,21 @@ def convert_df(input_df):
 st.header("Confirmatory Path Analysis")
 #st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.write("I studied the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI) of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery)." )
+
 st.text("""
 I wrote my own program using R to:
 • clean, screen, and validate 35 seasons of bird banding data  
-• conducted exploratory data analysis 
+• conduct exploratory data analysis 
+    • prove season as a significant grouping variable using multi-group analysis from the lavaan package 
+• calculate variables essential to the analysis
+    •SMI = Mass of the individual * (Mean wing chord of the entire population/Wing chord of the individual)^[(Slope/R), 
+        where R and Slope are from the standardized major axis regression of the population (Unflattened wing chord: Body mass)]
 • Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
 """)
+#mixed-effects modeling to include the migratory 
+#period as a random effect (see below). Therefore, we chose to establish separate models by season using a 
+#local estimation approach of path analysis (Grace et al. 2012) or confirmatory path analysis (CPA; Shipley 
+#2009, Lefcheck 2016) implemented by the R packages piecewiseSEM (Lefcheck 2016) and nlme (Pinheiro et al. 2015)
 st.caption("Cleaned up 35 seasons of data")
 
 st.caption("we were able to use path analysis to analyze the direct and indirect effects on SMI and develop a") 
@@ -86,7 +95,7 @@ st.caption("We used the differences between the Julian capture date and the medi
 st.caption("median capture date by season for each species) for the analyses.")
 
 st.caption("We calculated energetic condition based on a scaled mass index (SMI) of body condition for each")
-st.caption("bird (Peig and Green 2009, 2010): SMI 5 Mass of the individual * (Mean wing chord of the entire population/")
+st.caption("bird (Peig and Green 2009, 2010): SMI = Mass of the individual * (Mean wing chord of the entire population/")
 st.caption("Wing chord of the individual)^(Slope/R), where R and Slope are from the standardized major axis regression") 
 st.caption("of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass")
 st.caption("to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population") 
@@ -103,14 +112,7 @@ st.caption("within the population sample for each species")
 #because it is robust to unequal sample sizes and does not assume homogeneity of the variance (Moser and Stevens 1992). 
 #Since we had large sample sizes, we could assume that our sample was approximately normally distributed based on the 
 #central limit theorem (Lumley et al. 2002, Ghasemi and Zahediasl 2012). We evaluated all statistical significance 
-#tests at α = 0.05. All statistical analyses (including path analysis model generation described below) were run in 
-#R version 4.0.3 (R Core Team 2021).
-
-#We tested season as a significant grouping variable for each model using multi-group analysis from the lavaan 
-#package (Rosseel 2012) in R (R Core Team 2021). We chose to use lavaan for the multi-group analyses because 
-#it provided the flexibility of implementation and informative results. All models for each species were 
-#significantly different when comparing spring and autumn using multi-group estimation (HETH: χ2 = 82.2; df = 2, 
-#8; P < 0.001; SWTH: χ2 = 131.2; df = 2, 8; P < 0.001; VEER: χ2 = 41.5; df = 2, 8; P < 0.001; Supplemental Table 1). 
+#tests at α = 0.05. 
 
 #We did not use the coefficient results from the multi-group analyses to create our models because we wanted to 
 #use a different approach to path analysis that would support mixed-effects modeling to include the migratory 
