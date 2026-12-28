@@ -62,10 +62,10 @@ st.text("""
 I wrote my own program using R to:
 • clean, screen, and validate 35 seasons of bird banding data  
 • conduct exploratory data analysis 
-    • prove season as a significant grouping variable using multi-group analysis from the lavaan package 
+    • prove season as a significant grouping variable using multi-group analysis (lavaan package) 
 • calculate variables essential to the analysis
-    •SMI = Mass of the individual * (Mean wing chord of the entire population/Wing chord of the individual)^[(Slope/R), 
-        where R and Slope are from the standardized major axis regression of the population (Unflattened wing chord: Body mass)]
+    •SMI = Mass of individual * (Mean wing chord of entire population/Wing chord of individual)^[(Slope/R), 
+    where R and Slope are from the standardized major axis regression of population (Unflattened wing chord: Body mass)]
 • Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
 """)
 #mixed-effects modeling to include the migratory 
