@@ -54,7 +54,7 @@ def convert_df(input_df):
 st.header("Confirmatory Path Analysis")
 #st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.caption("I studied the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI) of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery)." )
-st.markdown("""
+st.write("""
 Here is a properly formatted list:
 
 * First item
@@ -64,7 +64,7 @@ Here is a properly formatted list:
 """)
 st.markdown("
 I wrote my own program using R to:  \n
-    - clean, screen, and validate 35 seasons of bird banding data  \n- conducted exploratory data analysis  \n- Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
+    • clean, screen, and validate 35 seasons of bird banding data  \n• conducted exploratory data analysis  \n• Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
 ")
 st.caption("Cleaned up 35 seasons of data")
 
