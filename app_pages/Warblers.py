@@ -61,7 +61,7 @@ st.caption("https://www.tandfonline.com/doi/full/10.1676/20-00103")
 df2 = pd.DataFrame(
       {
       'Species': ["blah",],
-      'Outer': ["https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/DOA_to_SMI-SWTH.tiff",
+      'Outer': ["https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/SMI_Change_vs._Time_Held.tiff",
                ],
       }
 )
