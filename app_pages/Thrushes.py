@@ -150,9 +150,9 @@ st.caption("For more information see this document or ask me directly for a copy
 df2 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
-      'Outer': ["https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/DOA_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Age_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Outer/Hour_to_SMI-SWTH.tiff"
+      'Outer': ["https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.tiff",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.tiff"
                ],
       }
 )
