@@ -63,54 +63,27 @@ I wrote my own program using R to:
 • clean, screen, and validate 35 seasons of bird banding data  
 • conduct exploratory data analysis 
     • prove season as a significant grouping variable using multi-group analysis (lavaan package) 
+    • verify that each model met the assumptions for linear regressions or a linear mixed-effects model
+        • Linearity confirmed via fitted vs. model residual plots (base R package). 
+        • Homogeneity of the residuals in each model with scale-location plots (base R package)
+        • Normality via Q-Q plots (base R package) 
+        • Multicollinearity via VIF values (semEff package)
 • calculate variables essential to the analysis
-    •SMI = Mass of individual * (Mean wing chord of entire population/Wing chord of individual)^[(Slope/R), 
-    where R and Slope are from the standardized major axis regression of population (Unflattened wing chord: Body mass)]
+    • SMI = Mass of individual * (Mean wing chord of entire population/Wing chord of individual)^[(Slope/R), 
+    where R and Slope are from regression of population (Unflattened wing chord: Body mass)]
+    • Assign variables to data including 1-35 seasons, spring vs autumn, Julian capture date and the median date, etc.
+• Confirmatory path analysis models with migratory period as a random effect for each species (piecewiseSEM and nlme packages)
 • Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
 """)
-#mixed-effects modeling to include the migratory 
-#period as a random effect (see below). Therefore, we chose to establish separate models by season using a 
-#local estimation approach of path analysis (Grace et al. 2012) or confirmatory path analysis (CPA; Shipley 
-#2009, Lefcheck 2016) implemented by the R packages piecewiseSEM (Lefcheck 2016) and nlme (Pinheiro et al. 2015)
 
 
-st.caption("We chose to use path analysis over other modeling techniques to examine not only the direct effects on SMI but")
-st.caption("also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the") 
-st.caption("mediating variable and to determine the direct effects independent of any indirect effects.")
+st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries. 
 
-st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries. We compiled data by season for") 
-st.caption("all years because analyzing interannual variation was not of interest to this study.")
-
-st.caption("Capture date was standardized to compare spring and autumn and was found by subtracting a bird’s")
-st.caption("capture day from the median passage day for that season (as in Holzschuh and Deutschlander 2016). ")
-st.caption("We used the differences between the Julian capture date and the median date (with zero being equal to the ")
-st.caption("median capture date by season for each species) for the analyses.")
-
-st.caption("We calculated energetic condition based on a scaled mass index (SMI) of body condition for each")
-st.caption("bird (Peig and Green 2009, 2010): SMI = Mass of the individual * (Mean wing chord of the entire population/")
-st.caption("Wing chord of the individual)^(Slope/R), where R and Slope are from the standardized major axis regression") 
 st.caption("of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass")
 st.caption("to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population") 
 st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
 st.caption("within the population sample for each species")
-#Capture date was standardized to compare spring and autumn using a median date, calculated for each season by year 
-#(as in Holzschuh and Deutschlander 2016). We used the differences between the Julian capture date and the median date 
-#(with zero being equal to the median capture date by season for each species) for the analyses. Each migratory period 
-#was also assigned a unique value (i.e., 1-35) that differentiated it from another (i.e., the first migratory period 
-#was autumn 1999, the second was spring 2000, the third was autumn 2000, and so on). This variable was used as a 
-#random effect to account for environmental variation that may have been present between migratory periods. 
 
-#We used Welch’s t-test to make across season and age class comparisons of energetic condition (SMI) for each species 
-#because it is robust to unequal sample sizes and does not assume homogeneity of the variance (Moser and Stevens 1992). 
-#Since we had large sample sizes, we could assume that our sample was approximately normally distributed based on the 
-#central limit theorem (Lumley et al. 2002, Ghasemi and Zahediasl 2012). We evaluated all statistical significance 
-#tests at α = 0.05. 
-
-#We did not use the coefficient results from the multi-group analyses to create our models because we wanted to 
-#use a different approach to path analysis that would support mixed-effects modeling to include the migratory 
-#period as a random effect (see below). Therefore, we chose to establish separate models by season using a 
-#local estimation approach of path analysis (Grace et al. 2012) or confirmatory path analysis (CPA; Shipley 
-#2009, Lefcheck 2016) implemented by the R packages piecewiseSEM (Lefcheck 2016) and nlme (Pinheiro et al. 2015). 
 #We calculated the strength and significance of pathways using estimated standardized and unstandardized path 
 #coefficients. The standardization of path coefficients was determined using the standard deviation of the 
 #estimated or unstandardized effect, making it possible to make direct within model path comparisons to 
