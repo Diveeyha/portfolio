@@ -231,7 +231,7 @@ if __name__ == "__main__":
         </style>
 
         <div class="custom-footer">
-            © 2026-2027 Michelle Gianvecchio
+            © 2026-2027 Michelle Gianvecchio. All content & media reserved.
         </div>
     """,
       unsafe_allow_html=True,
