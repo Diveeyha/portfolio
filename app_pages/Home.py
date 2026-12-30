@@ -3,6 +3,7 @@ import streamlit as st
 st.set_page_config(page_title="My Streamlit App", page_icon="🎈")
 
 st.title("🎈 My Bio")
+st.write("webscraping")
 
 st.markdown(
       """
