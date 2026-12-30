@@ -51,9 +51,9 @@ def convert_df(input_df):
                             index=False, header=False).replace("\\n", "<br>")
 
 
-st.header("Confirmatory Path Analysis")
+st.header("Path Analysis")
 #st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
-st.write("I used CPA to study the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI)", 
+st.write("I used Confirmatory Path Analysis to study the direct and indirect effects of season, capture date, hour captured, and age on the energetic condition (SMI)", 
     "of Catharus thrushes (Hemit Thrush, Swainson's Thrush, and Veery). We chose CPA over other modeling techniques to examine not only the direct effects on SMI but",
     "also the indirect effects to see if the variation explained by the explanatory variable was due entirely or in part to the",
     "mediating variable and to determine the direct effects independent of any indirect effects." )
