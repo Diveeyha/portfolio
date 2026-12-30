@@ -14,7 +14,7 @@ pg = st.navigation(
         "Mini-Projects": [eBird_weather, binary_classifier], 
         "Master's Thesis Work": [thrushes, warblers]
     }
-        
+    , position="top"    
 )
 
 #Draw custom nav FIRST in the sidebar
