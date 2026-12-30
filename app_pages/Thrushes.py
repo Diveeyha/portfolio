@@ -77,7 +77,7 @@ I wrote my own program using R to:
 """)
 
 
-st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries. 
+st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries." )
 
 st.caption("of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass")
 st.caption("to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population") 
