@@ -64,60 +64,23 @@ I wrote my own program using R to:
 • conduct exploratory data analysis 
     • prove season as a significant grouping variable using multi-group analysis (lavaan package) 
     • verify that each model met the assumptions for linear regressions or a linear mixed-effects model
-        • Linearity confirmed via fitted vs. model residual plots (base R package). 
-        • Homogeneity of the residuals in each model with scale-location plots (base R package)
-        • Normality via Q-Q plots (base R package) 
+        • Linearity confirmed via Residuals vs. Fitted plots (base R package). 
+        • Homoscedasticity in each model with Scale-Location plots (base R package)
+        • Normality of the Residuals via Q-Q plots (base R package) 
         • Multicollinearity via VIF values (semEff package)
 • calculate variables essential to the analysis
     • SMI = Mass of individual * (Mean wing chord of entire population/Wing chord of individual)^[(Slope/R), 
     where R and Slope are from regression of population (Unflattened wing chord: Body mass)]
     • Assign variables to data including 1-35 seasons, spring vs autumn, Julian capture date and the median date, etc.
-• Confirmatory path analysis models with migratory period as a random effect for each species (piecewiseSEM and nlme packages)
-• Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
+    • Confirmatory path analysis models with migratory period as a random effect for each species (piecewiseSEM and nlme packages)
+        • Fisher’s C goodness-of-fit statistic to assess model fit
+        • standardized effect, used to make direct within model path comparisons to determine relative impacts of the variables
+        • unstandardized coefficients were used to make comparisons between models
+        • Conditional - Marginal R2 = Variation explained by the Random effect (improved models by an additional 1-6%)
+    • Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
+        • Large sample assumed approximately normal based on central limit theorem (3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries.)
 """)
 
-
-st.caption("3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries." )
-
-st.caption("of the population (Unflattened wing chord: Body mass). The SMI was used to estimate each individual’s mass")
-st.caption("to reflect what it would be if their body size (i.e., unflattened wing chord) were equal to the population") 
-st.caption("mean. Using a body size–corrected mass enabled us to directly compare each individual’s energetic condition") 
-st.caption("within the population sample for each species")
-
-#We calculated the strength and significance of pathways using estimated standardized and unstandardized path 
-#coefficients. The standardization of path coefficients was determined using the standard deviation of the 
-#estimated or unstandardized effect, making it possible to make direct within model path comparisons to 
-#determine relative impacts of the variables (Grace and Bollen 2005). The unstandardized coefficients were 
-#used to make comparisons between models because the calculated standard deviation of the data for each 
-#variable within a model may not be equal between models. The unstandardized coefficient estimates relate to 
-#the slope of the relationship between the predictor and response variable when all other pathways are held 
-#constant (Grace and Bollen 2005). Additionally, we used Fisher’s C goodness-of-fit statistic to assess model 
-#fit (Lefcheck 2016). A significant goodness-of-fit result (i.e., P < 0.05) and a large C value may indicate 
-#a poor model fit, while a path model that fails to reject the null hypothesis and has a small test statistic 
-#can be considered a good fit (i.e., P > 0.05; Grace et al. 2015, Lefcheck 2016). 
-#Including mixed-effects in our models enabled us to create path models with migratory period as a random 
-#effect. We chose to include a random effect because we expected there to be some variation among migratory 
-#periods potentially caused by exogenous effects (e.g., weather) that were not solely a reflection of the 
-#season. Marginal and conditional R2 values were used to determine how much the model contributed to the 
-#variation in SMI with and without the random effect of season, respectively (Nakagawa and Schielzeth 2013). 
-#We calculated the additional variation attributed by the random effect by finding the difference between the 
-#variation explained by the fixed effects (marginal R2) and the variation explained by all effects (i.e., 
-#fixed + random effects, conditional R2), which improved the R2 values for the variation in SMI explained 
-#by an additional 1-6%.
-#Since a CPA model is comprised of linear regressions that are analyzed independently of one another, it was 
-#necessary to verify that each model met the assumptions of a linear mixed-effects model (Bates et al. 2015, 
-#Lefcheck 2016, 2021). Linearity between each predictor variable and response variable was visually confirmed 
-#via fitted vs. model residual plots created using the plot function from the base R package (test results 
-#not given here; R Core Team 2021). We visually confirmed the homogeneity of the residuals in each model 
-#with scale-location plots also created using base R (test results not shown; R Core Team 2021). Q-Q plots 
-#created using the qqnorm function from the base R package demonstrated the normality of each model and 
-#its corresponding random effect (test results not shown; R Core Team 2021). We calculated variance inflation 
-#factor (VIF) values to test for multicollinearity with the semEff package in R (Murphy 2020). Because all 
-#VIF values were between 1 and 1.5, multicollinearity was not present in any model (Fox and Monette 1992).
-#Path analysis, like regression, does not have the power to prove causation. However, path analysis can be 
-#used to evaluate how well the proposed model fits the data provided. We use the term “effects,” which 
-#may imply causality; however, it is important to note that this is strictly an observational study with 
-#the defined pathways representing “causal hypotheses” rather than true causality (Streiner 2005).
 
 st.caption("For more information see this document or ask me directly for a copy https://www.tandfonline.com/doi/full/10.1676/22-00073")
 df2 = pd.DataFrame(
