@@ -13,7 +13,7 @@ def image_to_base64(img):
     if img:
         with BytesIO() as buffer:
             img.save(buffer, format="PNG")  # 'png' or 'tiff'
-            return base64.b64encode(buffer.getvalue()).decode("utf-8")
+            return base64.b64encode(buffer.getvalue()).decode()
 
 
 def image_formatter(path_or_url):
