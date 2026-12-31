@@ -78,7 +78,7 @@ I wrote my own program using R to:
 
 
 st.caption("For more information see this document or request a copy https://www.tandfonline.com/doi/full/10.1676/22-00073")
-
+st.divider()
 
 st.subheader("Examples")
 title1 = "Change in Energetic Condition Based on Capture Date"
