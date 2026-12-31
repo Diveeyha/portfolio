@@ -54,7 +54,7 @@ def convert_df(input_df):
 st.header("Likelihood-Ratio Test")
 #st.subheader("Evaluating the impacts of season, timing, and age on the energetic condition of Catharus thrushes at a northern stopover site")
 st.write("Warblers")
-st.caption("For more information see this document or request a copy "https://www.tandfonline.com/doi/full/10.1676/20-00103")
+st.caption("For more information see this document or request a copy https://www.tandfonline.com/doi/full/10.1676/20-00103")
 st.divider()
 
 
