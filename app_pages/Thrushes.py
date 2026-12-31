@@ -47,8 +47,7 @@ def image_formatter(path_or_url):
 
 # @st.cache_data
 def convert_df(input_df):
-    return input_df.to_html(escape=False, formatters=dict(Outer=image_formatter),
-                            index=False, header=False).replace("\\n", "<br>")
+    return input_df.to_html(escape=False, index=False, header=False).replace("\\n", "<br>")
 
 
 st.header("Path Analysis", text_alignment="center")
@@ -86,13 +85,13 @@ st.caption("For more information see this document or request a copy https://www
 
 
 st.subheader("Examples (Swainson's Thrush)")
-df1 = pd.DataFrame(
-      {
-      "Change in Energetic Condition Based on Capture Date": [
-          "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff",
-  ],
-      }
-)
+title = "Change in Energetic Condition Based on Capture Date"
+img_url = "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff" # See note below on .tiff
+
+# Combine text and HTML <img> tag into one single string inside the list
+cell_content = f"<b>{title}</b><br><img src='{img_url}' width='400'>"
+
+df1 = pd.DataFrame({"Outer": [cell_content]})
 html_view1 = convert_df(df1)
 st.markdown(html_view1, unsafe_allow_html=True)
 
