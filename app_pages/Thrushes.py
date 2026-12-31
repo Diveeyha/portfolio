@@ -82,14 +82,14 @@ st.caption("For more information see this document or request a copy https://www
 
 st.subheader("Examples (Swainson's Thrush)")
 title1 = "Change in Energetic Condition Based on Capture Date"
-cell_content1 = f"<div style='width: 400px;'><b>{title}</b><br>{image_formatter("app_pages/Outer/DOA_to_SMI-SWTH.png")}</div>"
+cell_content1 = f"<div style='width: 400px;'><b>{title1}</b><br>{image_formatter("app_pages/Outer/DOA_to_SMI-SWTH.png")}</div>"
 
 df1 = pd.DataFrame({"Outer": [cell_content1]})
 html_view1 = convert_df(df1)
 st.markdown(html_view1, unsafe_allow_html=True)
 
 title2 = "Energetic Condition Based on Age"
-cell_content2 = f"<div style='width: 400px;'><b>{title}</b><br>{image_formatter("app_pages/Outer/Age_to_SMI-SWTH.png")}</div>"
+cell_content2 = f"<div style='width: 400px;'><b>{title2}</b><br>{image_formatter("app_pages/Outer/Age_to_SMI-SWTH.png")}</div>"
 
 df2 = pd.DataFrame({'Outer': [cell_content2]})
 html_view2 = convert_df(df2)
@@ -97,7 +97,7 @@ st.markdown(html_view2, unsafe_allow_html=True)
 
 
 title3 = "Change in Energetic Condition Based on Hour Captured"
-cell_content3 = f"<div style='width: 400px;'><b>{title}</b><br>{image_formatter("app_pages/Outer/Hour_to_SMI-SWTHH.png")}</div>"
+cell_content3 = f"<div style='width: 400px;'><b>{title3}</b><br>{image_formatter("app_pages/Outer/Hour_to_SMI-SWTHH.png")}</div>"
 
 df3 = pd.DataFrame({'Outer': [cell_content3]})
 html_view3 = convert_df(df3)
