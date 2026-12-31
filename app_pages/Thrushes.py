@@ -84,7 +84,7 @@ st.subheader("Examples (Swainson's Thrush)")
 title = "Change in Energetic Condition Based on Capture Date"
 
 # Use the relative local path instead of the https://githubusercontent.com URL
-local_path = "portfolio/app_pages/Masters_files/DOA_to_SMI-SWTH.png"
+local_path = "app_pages/Outer/Masters_files/DOA_to_SMI-SWTH.png"
 img_html = image_formatter(local_path)
 
 # Wrap in a 400px div to match your original width='400' layout
