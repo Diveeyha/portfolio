@@ -15,7 +15,7 @@ def image_to_base64(img):
             img.save(buffer, format="PNG")  # 'png' or 'tiff'
             return base64.b64encode(buffer.getvalue()).decode()
 
-
+@st.cache_data
 def image_formatter(path_or_url):
   try:
     if path_or_url.startswith("http"):
@@ -42,10 +42,6 @@ def image_formatter(path_or_url):
     return ""
       
 
-# def sci_name_formatter(txt):
-#     return display( HTML( df.to_html().replace("\\n","<br>") ) )
-
-# @st.cache_data
 def convert_df(input_df):
     return input_df.to_html(escape=False, index=False, header=False).replace("\\n", "<br>")
 
@@ -87,13 +83,11 @@ st.caption("For more information see this document or request a copy https://www
 st.subheader("Examples (Swainson's Thrush)")
 title = "Change in Energetic Condition Based on Capture Date"
 
-# Use the relative path inside your repo instead of the raw.githubusercontent URL
-local_img_path = "app_pages/Masters_files/DOA_to_SMI-SWTH.png"
+# Use the relative local path instead of the https://githubusercontent.com URL
+local_path = "app_pages/Masters_files/DOA_to_SMI-SWTH.png"
+img_html = image_formatter(local_path)
 
-# Use your existing image_formatter() to encode it as base64
-img_html = image_formatter(local_img_path)
-
-# Combine title and formatted image (adjust width via a wrapper div if needed)
+# Wrap in a 400px div to match your original width='400' layout
 cell_content = f"<div style='width: 400px;'><b>{title}</b><br>{img_html}</div>"
 
 df1 = pd.DataFrame({"Outer": [cell_content]})
