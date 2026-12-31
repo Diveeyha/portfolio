@@ -84,15 +84,7 @@ I wrote my own program using R to:
 
 st.caption("For more information see this document or request a copy https://www.tandfonline.com/doi/full/10.1676/22-00073")
 
-df1 = pd.DataFrame(
-      {
-      'Species': ["blah", "IDK", "lalala"],
-      'Outer': ["https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.tiff",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.tiff"
-               ],
-      }
-)
+
 st.subheader("Examples (Swainson's Thrush)")
 df1 = pd.DataFrame(
       {
@@ -104,7 +96,7 @@ df1 = pd.DataFrame(
 html_view1 = convert_df(df1)
 st.markdown(html_view1, unsafe_allow_html=True)
 
-df1 = pd.DataFrame(
+df2 = pd.DataFrame(
       {
       'Outer': ["Energetic Condition Based on Age",
                "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.tiff"
@@ -114,7 +106,7 @@ df1 = pd.DataFrame(
 html_view2 = convert_df(df2)
 st.markdown(html_view2, unsafe_allow_html=True)
 
-df1 = pd.DataFrame(
+df3 = pd.DataFrame(
       {
       'Outer': ["Change in Energetic Condition Based on Hour Captured",
                "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.tiff"
@@ -122,7 +114,7 @@ df1 = pd.DataFrame(
       }
 )
 html_view3 = convert_df(df3)
-st.markdown(html_view2, unsafe_allow_html=True)
+st.markdown(html_view3, unsafe_allow_html=True)
 st.markdown("#")
 
 
