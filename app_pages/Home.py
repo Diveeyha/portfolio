@@ -5,6 +5,12 @@ st.set_page_config(page_title="My Streamlit App", page_icon="🎈")
 st.title("🎈 My Bio")
 st.write("webscraping")
 
+st.text("• Data Collection & Cleaning: Use web scraping, APIs, or messy public government databases to show you can handle missing values,")
+st.text("outliers, and formatting issues—which make up 80% of the job.")
+st.text("• Exploratory Data Analysis (EDA) & Modeling: Show why you chose a specific algorithm over simpler baselines, and explain the ")
+st.text("trade-offs (e.g., interpretability vs. accuracy).")
+
+
 st.markdown(
       """
         <style>
