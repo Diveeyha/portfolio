@@ -86,7 +86,7 @@ st.caption("For more information see this document or request a copy https://www
 
 st.subheader("Examples (Swainson's Thrush)")
 title = "Change in Energetic Condition Based on Capture Date"
-img_url = "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff" # See note below on .tiff
+img_url = "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.png"
 
 # Combine text and HTML <img> tag into one single string inside the list
 cell_content = f"<b>{title}</b><br><img src='{img_url}' width='400'>"
@@ -98,7 +98,7 @@ st.markdown(html_view1, unsafe_allow_html=True)
 df2 = pd.DataFrame(
       {
       'Outer': ["Energetic Condition Based on Age",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.tiff"
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.png"
                ],
       }
 )
@@ -108,7 +108,7 @@ st.markdown(html_view2, unsafe_allow_html=True)
 df3 = pd.DataFrame(
       {
       'Outer': ["Change in Energetic Condition Based on Hour Captured",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.tiff"
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.png"
                ],
       }
 )
