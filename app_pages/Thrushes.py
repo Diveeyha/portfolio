@@ -81,44 +81,25 @@ st.caption("For more information see this document or request a copy https://www
 
 
 st.subheader("Examples (Swainson's Thrush)")
-title = "Change in Energetic Condition Based on Capture Date"
+title1 = "Change in Energetic Condition Based on Capture Date"
+cell_content1 = f"<div style='width: 400px;'><b>{title}</b><br>{image_formatter("app_pages/Outer/DOA_to_SMI-SWTH.png")}</div>"
 
-# Use the relative local path instead of the https://githubusercontent.com URL
-local_path = "app_pages/Outer/DOA_to_SMI-SWTH.png"
-img_html = image_formatter(local_path)
-
-# Wrap in a 400px div to match your original width='400' layout
-cell_content = f"<div style='width: 400px;'><b>{title}</b><br>{img_html}</div>"
-
-df1 = pd.DataFrame({"Outer": [cell_content]})
+df1 = pd.DataFrame({"Outer": [cell_content1]})
 html_view1 = convert_df(df1)
 st.markdown(html_view1, unsafe_allow_html=True)
-#img_url = "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.png"
 
-# Combine text and HTML <img> tag into one single string inside the list
-#cell_content = f"<b>{title}</b><br><img src='{img_url}' width='400'>"
+title2 = "Energetic Condition Based on Age"
+cell_content2 = f"<div style='width: 400px;'><b>{title}</b><br>{image_formatter("app_pages/Outer/Age_to_SMI-SWTH.png")}</div>"
 
-#df1 = pd.DataFrame({"Outer": [cell_content]})
-#html_view1 = convert_df(df1)
-#st.markdown(html_view1, unsafe_allow_html=True)
-
-df2 = pd.DataFrame(
-      {
-      'Outer': ["Energetic Condition Based on Age",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.png"
-               ],
-      }
-)
+df2 = pd.DataFrame({'Outer': [cell_content2]})
 html_view2 = convert_df(df2)
 st.markdown(html_view2, unsafe_allow_html=True)
 
-df3 = pd.DataFrame(
-      {
-      'Outer': ["Change in Energetic Condition Based on Hour Captured",
-               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.png"
-               ],
-      }
-)
+
+title3 = "Change in Energetic Condition Based on Hour Captured"
+cell_content3 = f"<div style='width: 400px;'><b>{title}</b><br>{image_formatter("app_pages/Outer/Hour_to_SMI-SWTHH.png")}</div>"
+
+df3 = pd.DataFrame({'Outer': [cell_content3]})
 html_view3 = convert_df(df3)
 st.markdown(html_view3, unsafe_allow_html=True)
 st.markdown("#")
