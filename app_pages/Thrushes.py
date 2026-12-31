@@ -88,7 +88,7 @@ st.caption("For more information see this document or request a copy https://www
 st.subheader("Examples (Swainson's Thrush)")
 df1 = pd.DataFrame(
       {
-      'Outer': ["Change in Energetic Condition Based on Capture Date"
+      "Change in Energetic Condition Based on Capture Date": [
           "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff",
   ],
       }
