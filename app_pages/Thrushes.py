@@ -97,7 +97,7 @@ st.markdown(html_view2, unsafe_allow_html=True)
 
 
 title3 = "Change in Energetic Condition Based on Hour Captured"
-cell_content3 = f"<div style='width: 400px;'><b>{title3}</b><br>{image_formatter("app_pages/Outer/Hour_to_SMI-SWTHH.png")}</div>"
+cell_content3 = f"<div style='width: 400px;'><b>{title3}</b><br>{image_formatter("app_pages/Outer/Hour_to_SMI-SWTH.png")}</div>"
 
 df3 = pd.DataFrame({'Outer': [cell_content3]})
 html_view3 = convert_df(df3)
