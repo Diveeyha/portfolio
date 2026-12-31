@@ -78,12 +78,13 @@ I wrote my own program using R to:
         • unstandardized coefficients were used to make comparisons between models
         • Conditional - Marginal R2 = Variation explained by the Random effect (improved models by an additional 1-6%)
     • Welch’s t-test to make across season and age class comparisons of energetic condition (SMI)
-        • Large sample assumed approximately normal based on central limit theorem (3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries.)
+        • Large sample approximately normal via central limit theorem (3,830 Hermit Thrushes, 3,145 Swainson’s Thrushes, and 536 Veeries.)
 """)
 
 
-st.caption("For more information see this document or ask me directly for a copy https://www.tandfonline.com/doi/full/10.1676/22-00073")
-df2 = pd.DataFrame(
+st.caption("For more information see this document or request a copy https://www.tandfonline.com/doi/full/10.1676/22-00073")
+
+df1 = pd.DataFrame(
       {
       'Species': ["blah", "IDK", "lalala"],
       'Outer': ["https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff",
@@ -92,8 +93,35 @@ df2 = pd.DataFrame(
                ],
       }
 )
-st.subheader("Swallowtails (Papilionidae)")
+st.subheader("Examples (Swainson's Thrush)")
+df1 = pd.DataFrame(
+      {
+      'Outer': ["Change in Energetic Condition Based on Capture Date"
+          "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.tiff",
+  ],
+      }
+)
+html_view1 = convert_df(df1)
+st.markdown(html_view1, unsafe_allow_html=True)
+
+df1 = pd.DataFrame(
+      {
+      'Outer': ["Energetic Condition Based on Age",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Age_to_SMI-SWTH.tiff"
+               ],
+      }
+)
 html_view2 = convert_df(df2)
+st.markdown(html_view2, unsafe_allow_html=True)
+
+df1 = pd.DataFrame(
+      {
+      'Outer': ["Change in Energetic Condition Based on Hour Captured",
+               "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/Hour_to_SMI-SWTH.tiff"
+               ],
+      }
+)
+html_view3 = convert_df(df3)
 st.markdown(html_view2, unsafe_allow_html=True)
 st.markdown("#")
 
