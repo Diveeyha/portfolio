@@ -86,14 +86,27 @@ st.caption("For more information see this document or request a copy https://www
 
 st.subheader("Examples (Swainson's Thrush)")
 title = "Change in Energetic Condition Based on Capture Date"
-img_url = "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.png"
 
-# Combine text and HTML <img> tag into one single string inside the list
-cell_content = f"<b>{title}</b><br><img src='{img_url}' width='400'>"
+# Use the relative path inside your repo instead of the raw.githubusercontent URL
+local_img_path = "app_pages/Masters_files/DOA_to_SMI-SWTH.png"
+
+# Use your existing image_formatter() to encode it as base64
+img_html = image_formatter(local_img_path)
+
+# Combine title and formatted image (adjust width via a wrapper div if needed)
+cell_content = f"<div style='width: 400px;'><b>{title}</b><br>{img_html}</div>"
 
 df1 = pd.DataFrame({"Outer": [cell_content]})
 html_view1 = convert_df(df1)
 st.markdown(html_view1, unsafe_allow_html=True)
+#img_url = "https://raw.githubusercontent.com/Diveeyha/portfolio/main/app_pages/Masters_files/DOA_to_SMI-SWTH.png"
+
+# Combine text and HTML <img> tag into one single string inside the list
+#cell_content = f"<b>{title}</b><br><img src='{img_url}' width='400'>"
+
+#df1 = pd.DataFrame({"Outer": [cell_content]})
+#html_view1 = convert_df(df1)
+#st.markdown(html_view1, unsafe_allow_html=True)
 
 df2 = pd.DataFrame(
       {
